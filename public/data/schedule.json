@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-11-29T21:36:09.519784Z",
+  "scrapedAt": "2026-11-29T22:59:18.034099Z",
   "gameCount": 1254,
   "games": [
     {
@@ -2759,7 +2759,7 @@
         "logo": "FH9"
       },
       "division": "U10",
-      "tier": "",
+      "tier": "Tier 1",
       "gameType": "FS",
       "arena": "Heron Park 1",
       "livebarn": "",
@@ -11109,7 +11109,7 @@
         "logo": "TR9"
       },
       "division": "U10",
-      "tier": "",
+      "tier": "Tier 1",
       "gameType": "FS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-11-01/17:10",
@@ -13784,7 +13784,7 @@
         "logo": "NT9"
       },
       "division": "U10",
-      "tier": "",
+      "tier": "Tier 1",
       "gameType": "FS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-11-08/17:50",
@@ -23413,8 +23413,11 @@
       "gameType": "FS",
       "arena": "Al Palladini B",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 7
+      }
     },
     {
       "id": "26-27_2026-11-29_17:45_York Mills Blue_Vaughan JCC",
@@ -23767,8 +23770,8 @@
       "livebarn": "",
       "status": "final",
       "score": {
-        "away": 0,
-        "home": 0
+        "away": 7,
+        "home": 3
       }
     },
     {
@@ -23830,7 +23833,7 @@
         "logo": "NT9"
       },
       "division": "U10",
-      "tier": "",
+      "tier": "Tier 1",
       "gameType": "FS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-11-29/17:10",
@@ -23972,8 +23975,11 @@
       "gameType": "FS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-11-29/16:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 10,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-11-29_17:00_George Bell_Faustina Black",
@@ -23994,8 +24000,11 @@
       "gameType": "FS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-11-29/17:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-11-29_14:40_Vaughan White_Vaughan JCC",
@@ -24043,8 +24052,8 @@
       "livebarn": "https://livebarn.com/en/video/3732/2026-11-29/15:50",
       "status": "final",
       "score": {
-        "away": 3,
-        "home": 1
+        "away": 7,
+        "home": 2
       }
     },
     {
@@ -24066,8 +24075,11 @@
       "gameType": "FS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-11-29/17:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-11-29_18:00_Faustina Black_York Mills Blue",
@@ -26306,7 +26318,7 @@
         "logo": "VAR"
       },
       "division": "U10",
-      "tier": "",
+      "tier": "Tier 1",
       "gameType": "FS",
       "arena": "Al Palladini A",
       "livebarn": "",
@@ -30200,7 +30212,7 @@
         "logo": "WP9"
       },
       "division": "U11",
-      "tier": "Tier 1",
+      "tier": "",
       "gameType": "WS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-12-13/17:00",
@@ -30531,11 +30543,7 @@
       "WS"
     ],
     "seasons": [
-      "26-27",
-      "25-26",
-      "24-25",
-      "23-24",
-      "22-23"
+      "26-27"
     ],
     "logos": {
       "AV9": "AV9.png",
