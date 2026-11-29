@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-11-29T14:05:52.674494Z",
+  "scrapedAt": "2026-11-29T21:36:09.519784Z",
   "gameCount": 1254,
   "games": [
     {
@@ -23765,8 +23765,11 @@
       "gameType": "FS",
       "arena": "Heron Park 1",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-11-29_17:20_West Hill_Avenue Road",
@@ -23919,8 +23922,11 @@
       "gameType": "FS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-11-29/13:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 13,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-11-29_14:50_Duffield Red_Vaughan White",
@@ -23941,8 +23947,11 @@
       "gameType": "FS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-11-29/14:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 12
+      }
     },
     {
       "id": "26-27_2026-11-29_16:00_Vaughan Red_Duffield White",
@@ -24007,8 +24016,11 @@
       "gameType": "FS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-11-29/14:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 10,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-11-29_15:50_Avenue Road_Etobicoke",
@@ -24029,8 +24041,11 @@
       "gameType": "FS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-11-29/15:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-11-29_17:00_Faustina Black_Vaughan JCC White",
