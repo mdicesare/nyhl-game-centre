@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-11-30T01:50:54.076981Z",
+  "scrapedAt": "2026-11-30T04:07:11.583306Z",
   "gameCount": 1254,
   "games": [
     {
@@ -23490,8 +23490,8 @@
       "livebarn": "",
       "status": "final",
       "score": {
-        "away": 2,
-        "home": 1
+        "away": 7,
+        "home": 3
       }
     },
     {
@@ -23563,8 +23563,11 @@
       "gameType": "FS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-11-29/20:25",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-11-29_21:35_Parkdale_Goulding Park",
@@ -23585,8 +23588,11 @@
       "gameType": "FS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-11-29/21:35",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-11-29_17:50_North Toronto Green_Warren Park White",
@@ -23657,8 +23663,11 @@
       "gameType": "FS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-11-29/20:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-11-29_21:20_North Toronto_Vaughan Black",
@@ -23679,8 +23688,11 @@
       "gameType": "FS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-11-29/21:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-11-29_17:10_Ted Reeve Red_York Mills Red",
@@ -23776,8 +23788,11 @@
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-11-29/20:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-11-29_16:10_Warren Park Red_West Hill Gold",
@@ -23873,8 +23888,11 @@
       "gameType": "FS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-11-29/17:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 7
+      }
     },
     {
       "id": "26-27_2026-11-29_18:20_Warren Park_Scarborough",
@@ -23895,8 +23913,11 @@
       "gameType": "FS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-11-29/18:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-11-29_19:30_Victoria Village_Scarborough Red",
@@ -23917,8 +23938,11 @@
       "gameType": "FS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-11-29/19:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-11-29_20:40_Victoria Village Orange_North Toronto Green",
@@ -23939,8 +23963,11 @@
       "gameType": "FS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-11-29/20:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-11-29_13:50_Vaughan Blue_Avenue Road",
