@@ -1,7 +1,7 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-01T20:48:34.369131Z",
-  "gameCount": 1358,
+  "scrapedAt": "2026-12-01T23:44:45.428735Z",
+  "gameCount": 1386,
   "games": [
     {
       "id": "26-27_2026-09-11_18:00_Knights_Vaughan Black",
@@ -30421,8 +30421,8 @@
         "logo": "SEA"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Commander Park R1",
       "livebarn": "https://livebarn.com/en/video/4091/2026-12-14/18:10",
       "status": "scheduled",
@@ -30443,8 +30443,8 @@
         "logo": "TR9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Commander Park R1",
       "livebarn": "https://livebarn.com/en/video/4091/2026-12-14/19:20",
       "status": "scheduled",
@@ -30465,8 +30465,8 @@
         "logo": "LE9"
       },
       "division": "U15",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Commander Park R1",
       "livebarn": "https://livebarn.com/en/video/4091/2026-12-14/20:30",
       "status": "scheduled",
@@ -30487,10 +30487,98 @@
         "logo": "WI9"
       },
       "division": "U16",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Commander Park R1",
       "livebarn": "https://livebarn.com/en/video/4091/2026-12-14/21:40",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_18:25_West Hill Gold_Victoria Village",
+      "date": "2026-12-14",
+      "time": "18:25",
+      "homeTeam": {
+        "id": "",
+        "name": "Victoria Village",
+        "logo": "VV9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "West Hill Gold",
+        "logo": "WH1"
+      },
+      "division": "U09",
+      "tier": "Tier 3",
+      "gameType": "WS",
+      "arena": "Commander Park R2",
+      "livebarn": "https://livebarn.com/en/video/4092/2026-12-14/18:25",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_19:35_York Mills Red_Scarborough",
+      "date": "2026-12-14",
+      "time": "19:35",
+      "homeTeam": {
+        "id": "",
+        "name": "Scarborough",
+        "logo": "SAE"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "York Mills Red",
+        "logo": "YM9"
+      },
+      "division": "U12",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Commander Park R2",
+      "livebarn": "https://livebarn.com/en/video/4092/2026-12-14/19:35",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_20:45_Scarborough Black_Etobicoke Blue",
+      "date": "2026-12-14",
+      "time": "20:45",
+      "homeTeam": {
+        "id": "",
+        "name": "Etobicoke Blue",
+        "logo": "EH9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Scarborough Black",
+        "logo": "SAE"
+      },
+      "division": "U15",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Commander Park R2",
+      "livebarn": "https://livebarn.com/en/video/4092/2026-12-14/20:45",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_21:55_Knights_Forest Hill Gold",
+      "date": "2026-12-14",
+      "time": "21:55",
+      "homeTeam": {
+        "id": "",
+        "name": "Forest Hill Gold",
+        "logo": "FH9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Knights",
+        "logo": "NK3"
+      },
+      "division": "U17",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Commander Park R2",
+      "livebarn": "https://livebarn.com/en/video/4092/2026-12-14/21:55",
       "status": "scheduled",
       "score": null
     },
@@ -30619,8 +30707,8 @@
         "logo": "NT9"
       },
       "division": "U15",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-14/20:20",
       "status": "scheduled",
@@ -30641,8 +30729,8 @@
         "logo": "YM9"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-14/21:30",
       "status": "scheduled",
@@ -30663,8 +30751,8 @@
         "logo": "YM9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-14/18:10",
       "status": "scheduled",
@@ -30685,8 +30773,8 @@
         "logo": "VAR"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-14/19:20",
       "status": "scheduled",
@@ -30707,8 +30795,8 @@
         "logo": "EH9"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-14/20:30",
       "status": "scheduled",
@@ -30729,8 +30817,8 @@
         "logo": "PW9"
       },
       "division": "U18",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-14/21:40",
       "status": "scheduled",
@@ -30751,8 +30839,8 @@
         "logo": "TR9"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Forest Hill",
       "livebarn": "https://livebarn.com/en/video/4437/2026-12-14/19:10",
       "status": "scheduled",
@@ -30795,10 +30883,76 @@
         "logo": "FH9"
       },
       "division": "U18",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Forest Hill",
       "livebarn": "https://livebarn.com/en/video/4437/2026-12-14/21:30",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_18:05_Vaughan JCC_Knights",
+      "date": "2026-12-14",
+      "time": "18:05",
+      "homeTeam": {
+        "id": "",
+        "name": "Knights",
+        "logo": "NK3"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Vaughan JCC",
+        "logo": "RHV"
+      },
+      "division": "U11",
+      "tier": "Tier 3",
+      "gameType": "WS",
+      "arena": "Honey and Barry North",
+      "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_19:15_Vaughan JCC_Knights",
+      "date": "2026-12-14",
+      "time": "19:15",
+      "homeTeam": {
+        "id": "",
+        "name": "Knights",
+        "logo": "NK3"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Vaughan JCC",
+        "logo": "RHV"
+      },
+      "division": "U12",
+      "tier": "Tier 3",
+      "gameType": "WS",
+      "arena": "Honey and Barry North",
+      "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_20:25_Vaughan JCC_Scarborough Black",
+      "date": "2026-12-14",
+      "time": "20:25",
+      "homeTeam": {
+        "id": "",
+        "name": "Scarborough Black",
+        "logo": "SAE"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Vaughan JCC",
+        "logo": "RHV"
+      },
+      "division": "U13",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Honey and Barry North",
+      "livebarn": "",
       "status": "scheduled",
       "score": null
     },
@@ -30817,8 +30971,8 @@
         "logo": "VAR"
       },
       "division": "U10",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "John Booth",
       "livebarn": "",
       "status": "scheduled",
@@ -30839,8 +30993,8 @@
         "logo": "PF9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "John Booth",
       "livebarn": "",
       "status": "scheduled",
@@ -30861,8 +31015,8 @@
         "logo": "AV9"
       },
       "division": "U16",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "John Booth",
       "livebarn": "",
       "status": "scheduled",
@@ -30883,10 +31037,98 @@
         "logo": "FA9"
       },
       "division": "U16",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "John Booth",
       "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_18:10_Ted Reeve_North Toronto Green",
+      "date": "2026-12-14",
+      "time": "18:10",
+      "homeTeam": {
+        "id": "",
+        "name": "North Toronto Green",
+        "logo": "NT9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Ted Reeve",
+        "logo": "TR9"
+      },
+      "division": "U10",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2026-12-14/18:10",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_19:20_Avenue Road Black_Victoria Village",
+      "date": "2026-12-14",
+      "time": "19:20",
+      "homeTeam": {
+        "id": "",
+        "name": "Victoria Village",
+        "logo": "VV9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Avenue Road Black",
+        "logo": "AV9"
+      },
+      "division": "U13",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2026-12-14/19:20",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_20:30_North Toronto_Vaughan JCC",
+      "date": "2026-12-14",
+      "time": "20:30",
+      "homeTeam": {
+        "id": "",
+        "name": "Vaughan JCC",
+        "logo": "RHV"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "North Toronto",
+        "logo": "NT9"
+      },
+      "division": "U16",
+      "tier": "Tier 1",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2026-12-14/20:30",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-14_21:40_Forest Hill Blue_Knights",
+      "date": "2026-12-14",
+      "time": "21:40",
+      "homeTeam": {
+        "id": "",
+        "name": "Knights",
+        "logo": "NK3"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Forest Hill Blue",
+        "logo": "FH9"
+      },
+      "division": "U18",
+      "tier": "Tier 3",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2026-12-14/21:40",
       "status": "scheduled",
       "score": null
     },
@@ -30905,8 +31147,8 @@
         "logo": "FA9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
       "status": "scheduled",
@@ -30927,8 +31169,8 @@
         "logo": "VAR"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
       "status": "scheduled",
@@ -30949,8 +31191,8 @@
         "logo": "LE9"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
       "status": "scheduled",
@@ -30971,8 +31213,8 @@
         "logo": "VAR"
       },
       "division": "U18",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
       "status": "scheduled",
@@ -31037,8 +31279,8 @@
         "logo": "RHV"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-15/20:20",
       "status": "scheduled",
@@ -31059,8 +31301,8 @@
         "logo": "WH1"
       },
       "division": "U18",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-15/21:30",
       "status": "scheduled",
@@ -31081,8 +31323,8 @@
         "logo": "RHV"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-15/19:10",
       "status": "scheduled",
@@ -31103,8 +31345,8 @@
         "logo": "VV9"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-15/20:20",
       "status": "scheduled",
@@ -31125,8 +31367,8 @@
         "logo": "EY9"
       },
       "division": "U16",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-15/21:30",
       "status": "scheduled",
@@ -31147,8 +31389,8 @@
         "logo": "PW9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-15/18:10",
       "status": "scheduled",
@@ -31169,8 +31411,8 @@
         "logo": "EH9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-15/19:20",
       "status": "scheduled",
@@ -31191,8 +31433,8 @@
         "logo": "YM9"
       },
       "division": "U15",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-15/20:30",
       "status": "scheduled",
@@ -31213,10 +31455,76 @@
         "logo": "VAR"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-15/21:40",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-15_19:40_York Mills Blue_Leaside Red",
+      "date": "2026-12-15",
+      "time": "19:40",
+      "homeTeam": {
+        "id": "",
+        "name": "Leaside Red",
+        "logo": "LE9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "York Mills Blue",
+        "logo": "YM9"
+      },
+      "division": "U10",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Leaside A",
+      "livebarn": "https://livebarn.com/en/video/3705/2026-12-15/19:40",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-15_20:50_Vaughan Red_Leaside White",
+      "date": "2026-12-15",
+      "time": "20:50",
+      "homeTeam": {
+        "id": "",
+        "name": "Leaside White",
+        "logo": "LE9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Vaughan Red",
+        "logo": "VAR"
+      },
+      "division": "U14",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Leaside A",
+      "livebarn": "https://livebarn.com/en/video/3705/2026-12-15/20:50",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-15_22:00_Ted Reeve Black_Leaside Gold",
+      "date": "2026-12-15",
+      "time": "22:00",
+      "homeTeam": {
+        "id": "",
+        "name": "Leaside Gold",
+        "logo": "LE9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Ted Reeve Black",
+        "logo": "TR9"
+      },
+      "division": "U17",
+      "tier": "Tier 3",
+      "gameType": "WS",
+      "arena": "Leaside A",
+      "livebarn": "https://livebarn.com/en/video/3705/2026-12-15/22:00",
       "status": "scheduled",
       "score": null
     },
@@ -31235,10 +31543,32 @@
         "logo": "NT9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Leaside B",
       "livebarn": "https://livebarn.com/en/video/3754/2026-12-15/17:55",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-15_19:00_Scarborough Red_Leaside White",
+      "date": "2026-12-15",
+      "time": "19:00",
+      "homeTeam": {
+        "id": "",
+        "name": "Leaside White",
+        "logo": "LE9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Scarborough Red",
+        "logo": "SAE"
+      },
+      "division": "U13",
+      "tier": "Tier 4",
+      "gameType": "WS",
+      "arena": "Leaside B",
+      "livebarn": "https://livebarn.com/en/video/3754/2026-12-15/19:00",
       "status": "scheduled",
       "score": null
     },
@@ -31257,8 +31587,8 @@
         "logo": "WI9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-16/18:10",
       "status": "scheduled",
@@ -31279,8 +31609,8 @@
         "logo": "YM9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-16/19:20",
       "status": "scheduled",
@@ -31301,8 +31631,8 @@
         "logo": "FH9"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-16/20:30",
       "status": "scheduled",
@@ -31323,8 +31653,8 @@
         "logo": "DF9"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-16/21:40",
       "status": "scheduled",
@@ -31345,8 +31675,8 @@
         "logo": "WH1"
       },
       "division": "U08",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-17/18:10",
       "status": "scheduled",
@@ -31367,8 +31697,8 @@
         "logo": "DF9"
       },
       "division": "U08",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-17/19:10",
       "status": "scheduled",
@@ -31389,8 +31719,8 @@
         "logo": "LE9"
       },
       "division": "U15",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-17/20:20",
       "status": "scheduled",
@@ -31411,10 +31741,32 @@
         "logo": "WP9"
       },
       "division": "U16",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-17/21:30",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_18:10_Ted Reeve Red_Faustina Black",
+      "date": "2026-12-17",
+      "time": "18:10",
+      "homeTeam": {
+        "id": "",
+        "name": "Faustina Black",
+        "logo": "FA9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Ted Reeve Red",
+        "logo": "TR9"
+      },
+      "division": "U11",
+      "tier": "Tier 1",
+      "gameType": "WS",
+      "arena": "Ford Performance Centre 3",
+      "livebarn": "https://livebarn.com/en/video/4126/2026-12-17/18:10",
       "status": "scheduled",
       "score": null
     },
@@ -31433,8 +31785,8 @@
         "logo": "VAR"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Ford Performance Centre 3",
       "livebarn": "https://livebarn.com/en/video/4126/2026-12-17/19:20",
       "status": "scheduled",
@@ -31455,10 +31807,32 @@
         "logo": "FA9"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Ford Performance Centre 3",
       "livebarn": "https://livebarn.com/en/video/4126/2026-12-17/20:30",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_21:40_Vaughan Red_Faustina Black",
+      "date": "2026-12-17",
+      "time": "21:40",
+      "homeTeam": {
+        "id": "",
+        "name": "Faustina Black",
+        "logo": "FA9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Vaughan Red",
+        "logo": "VAR"
+      },
+      "division": "U18",
+      "tier": "Tier 1",
+      "gameType": "WS",
+      "arena": "Ford Performance Centre 3",
+      "livebarn": "https://livebarn.com/en/video/4126/2026-12-17/21:40",
       "status": "scheduled",
       "score": null
     },
@@ -31477,8 +31851,8 @@
         "logo": "LE9"
       },
       "division": "U10",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Heron Park 1",
       "livebarn": "",
       "status": "scheduled",
@@ -31499,10 +31873,208 @@
         "logo": "WH1"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Heron Park 1",
       "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_20:30_Forest Hill Blue_West Hill",
+      "date": "2026-12-17",
+      "time": "20:30",
+      "homeTeam": {
+        "id": "",
+        "name": "West Hill",
+        "logo": "WH1"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Forest Hill Blue",
+        "logo": "FH9"
+      },
+      "division": "U15",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Heron Park 1",
+      "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_21:40_Forest Hill Gold_Leaside Red",
+      "date": "2026-12-17",
+      "time": "21:40",
+      "homeTeam": {
+        "id": "",
+        "name": "Leaside Red",
+        "logo": "LE9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Forest Hill Gold",
+        "logo": "FH9"
+      },
+      "division": "U17",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Heron Park 1",
+      "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_19:10_Faustina Black_York Mills Red",
+      "date": "2026-12-17",
+      "time": "19:10",
+      "homeTeam": {
+        "id": "",
+        "name": "York Mills Red",
+        "logo": "YM9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Faustina Black",
+        "logo": "FA9"
+      },
+      "division": "U13",
+      "tier": "Tier 1",
+      "gameType": "WS",
+      "arena": "John Booth",
+      "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_20:20_Parkdale_Duffield",
+      "date": "2026-12-17",
+      "time": "20:20",
+      "homeTeam": {
+        "id": "",
+        "name": "Duffield",
+        "logo": "DF9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Parkdale",
+        "logo": "PF9"
+      },
+      "division": "U14",
+      "tier": "Tier 3",
+      "gameType": "WS",
+      "arena": "John Booth",
+      "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_21:30_Vaughan Red_Duffield White",
+      "date": "2026-12-17",
+      "time": "21:30",
+      "homeTeam": {
+        "id": "",
+        "name": "Duffield White",
+        "logo": "DF9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Vaughan Red",
+        "logo": "VAR"
+      },
+      "division": "U16",
+      "tier": "Tier 3",
+      "gameType": "WS",
+      "arena": "John Booth",
+      "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_18:40_Mimico_Leaside Gold",
+      "date": "2026-12-17",
+      "time": "18:40",
+      "homeTeam": {
+        "id": "",
+        "name": "Leaside Gold",
+        "logo": "LE9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Mimico",
+        "logo": "QC9"
+      },
+      "division": "U11",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2026-12-17/18:40",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_19:50_Willowdale_Knights",
+      "date": "2026-12-17",
+      "time": "19:50",
+      "homeTeam": {
+        "id": "",
+        "name": "Knights",
+        "logo": "NK3"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Willowdale",
+        "logo": "WI9"
+      },
+      "division": "U13",
+      "tier": "Tier 4",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2026-12-17/19:50",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_21:00_North Toronto_Leaside Gold",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "homeTeam": {
+        "id": "",
+        "name": "Leaside Gold",
+        "logo": "LE9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "North Toronto",
+        "logo": "NT9"
+      },
+      "division": "U14",
+      "tier": "Tier 1",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2026-12-17/21:00",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-17_22:05_York Mills_Ted Reeve",
+      "date": "2026-12-17",
+      "time": "22:05",
+      "homeTeam": {
+        "id": "",
+        "name": "Ted Reeve",
+        "logo": "TR9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "York Mills",
+        "logo": "YM9"
+      },
+      "division": "U18",
+      "tier": "Tier 3",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2026-12-17/22:05",
       "status": "scheduled",
       "score": null
     },
@@ -31521,8 +32093,8 @@
         "logo": "NT9"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Victoria Village",
       "livebarn": "https://livebarn.com/en/video/4426/2026-12-17/18:10",
       "status": "scheduled",
@@ -31543,8 +32115,8 @@
         "logo": "VV9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Victoria Village",
       "livebarn": "https://livebarn.com/en/video/4426/2026-12-17/19:20",
       "status": "scheduled",
@@ -31565,8 +32137,8 @@
         "logo": "VV9"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Victoria Village",
       "livebarn": "https://livebarn.com/en/video/4426/2026-12-17/20:30",
       "status": "scheduled",
@@ -31587,8 +32159,8 @@
         "logo": "VV9"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Victoria Village",
       "livebarn": "https://livebarn.com/en/video/4426/2026-12-17/21:40",
       "status": "scheduled",
@@ -31609,8 +32181,8 @@
         "logo": "PW9"
       },
       "division": "U10",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-18/18:10",
       "status": "scheduled",
@@ -31631,8 +32203,8 @@
         "logo": "PF9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-18/19:10",
       "status": "scheduled",
@@ -31653,8 +32225,8 @@
         "logo": "QC9"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-18/20:20",
       "status": "scheduled",
@@ -31675,8 +32247,8 @@
         "logo": "NT9"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-18/21:30",
       "status": "scheduled",
@@ -31697,8 +32269,8 @@
         "logo": "LE9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-18/19:10",
       "status": "scheduled",
@@ -31719,8 +32291,8 @@
         "logo": "WH1"
       },
       "division": "U16",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-18/20:20",
       "status": "scheduled",
@@ -31741,8 +32313,8 @@
         "logo": "WI9"
       },
       "division": "U18",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-18/21:30",
       "status": "scheduled",
@@ -31763,8 +32335,8 @@
         "logo": "WI9"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-18/18:10",
       "status": "scheduled",
@@ -31785,8 +32357,8 @@
         "logo": "PF9"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-18/19:20",
       "status": "scheduled",
@@ -31807,8 +32379,8 @@
         "logo": "YM9"
       },
       "division": "U15",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-18/20:30",
       "status": "scheduled",
@@ -31829,8 +32401,8 @@
         "logo": "DF9"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-18/21:40",
       "status": "scheduled",
@@ -31851,8 +32423,8 @@
         "logo": "WP9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Lambton",
       "livebarn": "https://livebarn.com/en/video/4198/2026-12-18/18:10",
       "status": "scheduled",
@@ -31873,8 +32445,8 @@
         "logo": "WP9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Lambton",
       "livebarn": "https://livebarn.com/en/video/4198/2026-12-18/19:20",
       "status": "scheduled",
@@ -31895,8 +32467,8 @@
         "logo": "NK3"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Lambton",
       "livebarn": "https://livebarn.com/en/video/4198/2026-12-18/20:30",
       "status": "scheduled",
@@ -31917,8 +32489,8 @@
         "logo": "DF9"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Lambton",
       "livebarn": "https://livebarn.com/en/video/4198/2026-12-18/21:40",
       "status": "scheduled",
@@ -31939,8 +32511,8 @@
         "logo": "TR9"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 4",
+      "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-18/18:40",
       "status": "scheduled",
@@ -31961,8 +32533,8 @@
         "logo": "VV9"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-18/19:50",
       "status": "scheduled",
@@ -31983,10 +32555,32 @@
         "logo": "VAR"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-18/21:00",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-18_22:05_Vaughan Red_Ted Reeve Red",
+      "date": "2026-12-18",
+      "time": "22:05",
+      "homeTeam": {
+        "id": "",
+        "name": "Ted Reeve Red",
+        "logo": "TR9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Vaughan Red",
+        "logo": "VAR"
+      },
+      "division": "U17",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2026-12-18/22:05",
       "status": "scheduled",
       "score": null
     },
@@ -32005,8 +32599,8 @@
         "logo": "VAR"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
       "status": "scheduled",
@@ -32027,8 +32621,8 @@
         "logo": "PF9"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
       "status": "scheduled",
@@ -32049,8 +32643,8 @@
         "logo": "LE9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
       "status": "scheduled",
@@ -32071,10 +32665,32 @@
         "logo": "LE9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2026-12-19_12:10_Ted Reeve Red_George Bell",
+      "date": "2026-12-19",
+      "time": "12:10",
+      "homeTeam": {
+        "id": "",
+        "name": "George Bell",
+        "logo": "GB9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Ted Reeve Red",
+        "logo": "TR9"
+      },
+      "division": "U08",
+      "tier": "Tier E",
+      "gameType": "WS",
+      "arena": "Downsview",
+      "livebarn": "https://livebarn.com/en/video/4195/2026-12-19/12:10",
       "status": "scheduled",
       "score": null
     },
@@ -32093,8 +32709,8 @@
         "logo": "PCS"
       },
       "division": "U08",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier E",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-19/13:10",
       "status": "scheduled",
@@ -32115,8 +32731,8 @@
         "logo": "VAR"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier E",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-19/14:20",
       "status": "scheduled",
@@ -32137,8 +32753,8 @@
         "logo": "TR9"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier E",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-19/15:15",
       "status": "scheduled",
@@ -32159,8 +32775,8 @@
         "logo": "DF9"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier E",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-19/16:20",
       "status": "scheduled",
@@ -32181,8 +32797,8 @@
         "logo": "NT9"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier E",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-19/17:30",
       "status": "scheduled",
@@ -32203,8 +32819,8 @@
         "logo": "VAR"
       },
       "division": "U07",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Al Palladini B",
       "livebarn": "",
       "status": "scheduled",
@@ -32225,8 +32841,8 @@
         "logo": "VAR"
       },
       "division": "U08",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Al Palladini B",
       "livebarn": "",
       "status": "scheduled",
@@ -32247,8 +32863,8 @@
         "logo": "RHV"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Al Palladini B",
       "livebarn": "",
       "status": "scheduled",
@@ -32269,8 +32885,8 @@
         "logo": "VAR"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Al Palladini B",
       "livebarn": "",
       "status": "scheduled",
@@ -32291,8 +32907,8 @@
         "logo": "FH9"
       },
       "division": "U10",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-20/18:05",
       "status": "scheduled",
@@ -32313,8 +32929,8 @@
         "logo": "WI9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-20/19:15",
       "status": "scheduled",
@@ -32335,8 +32951,8 @@
         "logo": "FH9"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-20/20:25",
       "status": "scheduled",
@@ -32357,8 +32973,8 @@
         "logo": "EY9"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-20/21:35",
       "status": "scheduled",
@@ -32379,8 +32995,8 @@
         "logo": "AV9"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-20/17:50",
       "status": "scheduled",
@@ -32401,8 +33017,8 @@
         "logo": "AV9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 4",
+      "gameType": "WS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-20/19:00",
       "status": "scheduled",
@@ -32423,8 +33039,8 @@
         "logo": "FA9"
       },
       "division": "U15",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-20/20:10",
       "status": "scheduled",
@@ -32445,8 +33061,8 @@
         "logo": "PF9"
       },
       "division": "U17",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-20/21:20",
       "status": "scheduled",
@@ -32467,8 +33083,8 @@
         "logo": "DF9"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-20/17:10",
       "status": "scheduled",
@@ -32489,8 +33105,8 @@
         "logo": "FA9"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-20/18:20",
       "status": "scheduled",
@@ -32511,8 +33127,8 @@
         "logo": "DF9"
       },
       "division": "U16",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-20/19:30",
       "status": "scheduled",
@@ -32533,8 +33149,8 @@
         "logo": "YM9"
       },
       "division": "U16",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-20/20:40",
       "status": "scheduled",
@@ -32555,8 +33171,8 @@
         "logo": "VV9"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Heron Park 1",
       "livebarn": "",
       "status": "scheduled",
@@ -32577,8 +33193,8 @@
         "logo": "SEA"
       },
       "division": "U12",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 4",
+      "gameType": "WS",
       "arena": "Heron Park 1",
       "livebarn": "",
       "status": "scheduled",
@@ -32599,8 +33215,8 @@
         "logo": "TR9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Heron Park 1",
       "livebarn": "",
       "status": "scheduled",
@@ -32621,8 +33237,8 @@
         "logo": "SEA"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-12-20/17:10",
       "status": "scheduled",
@@ -32643,8 +33259,8 @@
         "logo": "EY9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-12-20/18:20",
       "status": "scheduled",
@@ -32665,8 +33281,8 @@
         "logo": "YM9"
       },
       "division": "U14",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 3",
+      "gameType": "WS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-12-20/19:30",
       "status": "scheduled",
@@ -32687,8 +33303,8 @@
         "logo": "TR9"
       },
       "division": "U15",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-12-20/20:40",
       "status": "scheduled",
@@ -32709,8 +33325,8 @@
         "logo": "DF9"
       },
       "division": "U07",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-20/13:50",
       "status": "scheduled",
@@ -32731,8 +33347,8 @@
         "logo": "AV9"
       },
       "division": "U08",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-20/14:50",
       "status": "scheduled",
@@ -32753,8 +33369,8 @@
         "logo": "RHV"
       },
       "division": "U08",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-20/16:00",
       "status": "scheduled",
@@ -32775,8 +33391,8 @@
         "logo": "DF9"
       },
       "division": "U08",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier E",
+      "gameType": "WS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-20/17:00",
       "status": "scheduled",
@@ -32797,8 +33413,8 @@
         "logo": "EY9"
       },
       "division": "U09",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-12-20/14:40",
       "status": "scheduled",
@@ -32819,8 +33435,8 @@
         "logo": "AV9"
       },
       "division": "U11",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 2",
+      "gameType": "WS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-12-20/15:50",
       "status": "scheduled",
@@ -32842,7 +33458,7 @@
       },
       "division": "U11",
       "tier": "",
-      "gameType": "",
+      "gameType": "WS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-12-20/17:00",
       "status": "scheduled",
@@ -32863,8 +33479,8 @@
         "logo": "YM9"
       },
       "division": "U13",
-      "tier": "",
-      "gameType": "",
+      "tier": "Tier 1",
+      "gameType": "WS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-12-20/18:10",
       "status": "scheduled",
