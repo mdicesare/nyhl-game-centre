@@ -143,6 +143,21 @@ jobs:
           IN_MODE: ${{ github.event.inputs.mode || '' }}
           IN_SCHEDULE: ${{ github.event.schedule }}
 
+      # On demand only: the scraper always writes its last raw responses to
+      # scraper/debug_*.html, and a dispatched run is the way to see what the
+      # source actually serves right now (the September/November redesigns
+      # changed row markup more than once). Scheduled runs stay clutter-free.
+      - name: Upload source dump
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-dump
+          path: |
+            scraper/debug_standings.html
+            scraper/debug_schedule.html
+            scraper/debug_get.html
+          if-no-files-found: warn
+
       - name: Validate output
         run: |
           python - <<'PY'
