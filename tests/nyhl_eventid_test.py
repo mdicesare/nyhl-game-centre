@@ -113,6 +113,40 @@ row_checks = [
 for label, ok in row_checks:
     check(f"fixture response: {label}", ok)
 
-total = len(cases) + 3 + len(row_checks)
+# --- the November 2026 markup: rows no longer declare their tier --------------
+# Live response captured 2026-12-01 via a dispatched run (the U15 Winter
+# Season Tier 3 table): every pipe identity is six fields now and reads "SL"
+# in the tier slot — the placeholder that used to sit only on the logo link.
+# Taking it as a tier filed fresh tables under a bogus "Sl" slice while the
+# real "Tier N" slices carried frozen rows forward, so the parser must read
+# it as "no tier declared" and take the tier from the response context (the
+# selected ddlTier option), while a row that still declares a real tier
+# keeps it — that precedence is what stops an echoed table being relabelled.
+
+new_html = (ROOT / "tests" / "fixtures" / "standings_u15_ws_tier3_20261201.html").read_text(
+    encoding="utf-8")
+no_ctx = m.parse_standings_table(new_html)
+with_ctx = m.parse_standings_table(new_html, context_tier="Tier 3")
+old_with_ctx = m.parse_standings_table(html, context_tier="Tier 2")
+
+new_checks = [
+    ("selected option names the rendered tier",
+     m.extract_selected_option(new_html, "ddlTier") == "Tier 3"),
+    ("rows parsed from the current markup", len(no_ctx) == 6),
+    ("placeholder SL never becomes a tier",
+     all(r.get("tier") == "" for r in no_ctx)),
+    ("selected option fills every row",
+     all(r.get("tier") == "Tier 3" for r in with_ctx)),
+    ("division still read off the row",
+     all(r.get("division") == "U15" for r in with_ctx)),
+    ("a declared tier beats the context (echo guard)",
+     all(r.get("tier") == "Tier 1" for r in old_with_ctx)),
+    ("winter table honestly at 0 GP",
+     all(r.get("gp") == 0 for r in with_ctx)),
+]
+for label, ok in new_checks:
+    check(f"nov-2026 markup: {label}", ok)
+
+total = len(cases) + 3 + len(row_checks) + len(new_checks)
 print(f"\n{total - failed}/{total} passed")
 sys.exit(1 if failed else 0)

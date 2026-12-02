@@ -346,6 +346,27 @@ def tier_label(text: Optional[str]) -> str:
     return " ".join(word.capitalize() for word in text.split())
 
 
+def pipe_tier(parts: list) -> str:
+    """The tier half of a pipe identity — "" when it is only a placeholder.
+
+    Every row link carries "id|NAME|season|division|TIER" (plus a logo field
+    since the late-November 2026 markup). Since that redesign the tier slot
+    reads "SL" on *every* row — real tiers never appear there anymore, and
+    taking the placeholder at face value filed fresh tables under a bogus
+    "Sl" tier while the real tier slices carried their old rows forward
+    forever. The table's actual tier now lives in the request context (the
+    selected ddlTier option), so a placeholder reads as "no tier declared"
+    and the caller supplies the context. A pre-redesign row that still
+    declares "Tier 1" passes straight through.
+    """
+    if len(parts) < 5:
+        return ""
+    raw = str(parts[4]).strip()
+    if raw.upper() == "SL":
+        return ""
+    return tier_label(raw)
+
+
 def split_division_tier(div_tier: str) -> tuple[str, str]:
     """Split a combined "U14 / Tier 3" cell into its two halves.
 
@@ -618,7 +639,7 @@ def fetch_standings_page(
     return resp.text
 
 
-def parse_standings_table(html: str) -> list[dict]:
+def parse_standings_table(html: str, context_tier: str = "") -> list[dict]:
     """
     Parse the standings repeater table into structured rows.
 
@@ -634,6 +655,14 @@ def parse_standings_table(html: str) -> list[dict]:
                  tier, so the balloon link is the one to trust)
       labels:    GP, W-L-T, PTS, WIN%, GFA, GAA, GF, GA, GF/GA,
                  Home, Away, P10, Streak, PIM
+
+    Since the late-November 2026 markup the *balloon* link carries the same
+    placeholder "SL" in its tier slot too (identity grew a sixth logo field),
+    so no row declares its tier anymore: pipe_tier reads the placeholder as
+    empty and `context_tier` — the tier this response is displaying, from the
+    selected ddlTier option or the tier that was just posted — fills it in.
+    A row that still declares a real tier (pre-redesign markup) wins over the
+    context, which is what keeps an echoed table from being relabelled.
 
     Legacy shape (0-indexed positional):
       0: Logo (img data-alt)   1: Team (data attr "3250|TEAM|25-26|U14|Tier 1")
@@ -705,13 +734,13 @@ def parse_standings_table(html: str) -> list[dict]:
                 team_id = ""
                 team_name = ""
                 division = ""
-                tier = ""
+                tier = tier_label(context_tier)
                 parts = a_tag.get("data", "").split("|")
                 if len(parts) >= 5:
                     team_id = parts[0].strip()
                     team_name = parts[1].strip()
                     division = parts[3].strip()
-                    tier = tier_label(parts[4])
+                    tier = pipe_tier(parts) or tier
                 elif len(parts) >= 2:
                     team_id = parts[0].strip()
                     team_name = parts[1].strip()
@@ -758,14 +787,14 @@ def parse_standings_table(html: str) -> list[dict]:
             team_id = ""
             team_name = team_cell.get("data", "").strip()
             division = ""
-            tier = ""
+            tier = tier_label(context_tier)
             if a_tag:
                 parts = a_tag.get("data", "").split("|")
                 if len(parts) >= 5:
                     team_id = parts[0].strip()
                     team_name = parts[1].strip()
                     division = parts[3].strip()
-                    tier = tier_label(parts[4])
+                    tier = pipe_tier(parts) or tier
                 elif len(parts) >= 2:
                     team_id = parts[0].strip()
                     team_name = parts[1].strip()
@@ -1341,7 +1370,17 @@ def scrape_standings(
             event_ids[gt] = extract_event_id(html) or event_ids[gt]
             raw_tier_options = extract_select_options(html, "ddlTier")
             tier_options = raw_tier_options or ["Tier 1"]
-            default_rows = parse_standings_table(html)
+            # The tier this response's table is showing lives in the option
+            # the dropdown marks selected (fallback: the first one, what a
+            # browser would post). Since the November 2026 markup no row
+            # declares a real tier of its own — the pipe identity carries the
+            # "SL" placeholder — this context is where a row's tier comes from.
+            default_tier = tier_label(extract_selected_option(html, "ddlTier"))
+            if default_tier == tier_label("ALL"):
+                # An "ALL" selection would mean every tier rendered at once —
+                # it is not a tier a row can belong to.
+                default_tier = ""
+            default_rows = parse_standings_table(html, context_tier=default_tier)
             if not default_rows:
                 # A response with no standings table is not this slice
                 # speaking. Selecting a historical season turns the later
@@ -1379,14 +1418,18 @@ def scrape_standings(
             counted = {}
             for raw in default_rows:
                 raw_tier = tier_label(raw.get("tier"))
+                if not raw_tier:
+                    # Neither the row nor the response declares a tier —
+                    # not recordable, and certainly not as "All".
+                    continue
                 # An explicit --tier run keeps only that tier; with tier=ALL
                 # accept whatever the server chose to show for this division.
-                if tier != "ALL" and raw_tier and raw_tier != tier_label(tier):
+                if tier != "ALL" and raw_tier != tier_label(tier):
                     continue
-                entry = normalize_standings(raw, season, div, raw_tier or tier_label(tier))
+                entry = normalize_standings(raw, season, div, raw_tier)
                 entry["gameType"] = gt
                 results.append(entry)
-                counted[raw_tier or "?"] = counted.get(raw_tier or "?", 0) + 1
+                counted[raw_tier] = counted.get(raw_tier, 0) + 1
 
             # Step 2: chain a tier selection for every tier that response did
             # not already hand us. Only that response's ViewState carries the
@@ -1409,7 +1452,10 @@ def scrape_standings(
                 chain = extract_viewstate(page)
                 event_ids[gt] = extract_event_id(page) or event_ids[gt]
                 kept = 0
-                for raw in parse_standings_table(page):
+                # Rows that declare nothing take the tier that was just
+                # posted; a row declaring a *different* real tier is an
+                # echoed table and is still dropped by the guard below.
+                for raw in parse_standings_table(page, context_tier=tier_label(t)):
                     raw_tier = tier_label(raw.get("tier"))
                     # A tier the server does not recognise falls back to its
                     # own selection — never record that as the tier asked for.

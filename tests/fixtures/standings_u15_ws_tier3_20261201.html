@@ -1,0 +1,527 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>
+	Agilex Standings
+</title>
+
+    <script src="../Scripts/bootstrap.bundle.min.js" type="text/javascript"></script>
+    <link href="../Content/bootstrap.min.css" rel="stylesheet" />
+
+    <script src="../Script/jquery.min.js" type="text/javascript"></script>
+    <script src="../Script/common.js?v=2" type="text/javascript"></script>
+    <script src="../Script/jquery.tablesorter.min.js" type="text/javascript"></script>
+	<script src="../Script/iframeResizer.contentWindow.min.js" type="text/javascript"></script>
+
+    <script type="text/javascript">
+        var client = 'NYHL';
+        g_DynamicLoading.js("Event.js?v=" + Date.now());
+        g_DynamicLoading.css("../App_Themes/" + client + "/Main.css?v=" + Date.now());
+
+        $(function () {
+            if (client !== 'NYHL') {
+                $('.switch-panel').hide();
+            }
+
+            var STORAGE_KEY = 'SSP_Standings';
+            var isPostBack = true;
+
+            // Map keys to your ASP.NET DropDownList ClientIDs
+            var dropdowns = {
+                division: '#ddlDiv',
+                category: '#ddlCat',
+                tier: '#ddlTier',
+                season: '#ddlSeason'
+            };
+
+            // 1. Save changes to sessionStorage whenever user manually selects a dropdown
+            $.each(dropdowns, function (key, selector) {
+                if ($(selector).length > 0) {
+                    $(document).on('change', selector, function () {
+                        saveField(STORAGE_KEY, key, $(this).val());
+                    });
+                }
+            });
+
+            // 2. On initial load ONLY, check if sessionStorage has saved filters
+            if (!isPostBack) {
+                var saved = getSavedData(STORAGE_KEY);
+
+                $('#hfRestoredFilters').val(JSON.stringify(saved));
+                __doPostBack('btnRestore', '');
+            }
+
+            $("a.linkButton").each(function () {
+                $(this).click(function () {
+                    var arr = $(this).attr("data").split('|');
+
+                    $.each(dropdowns, function (key, selector) {
+                        if ($(selector).length > 0) {
+                            saveField(STORAGE_KEY, key, $(selector).val());
+                        }
+                    });
+
+                    window.location.href = "Schedules.aspx?from=standings&event=" + g_EventID[client].Schedules + "&Centre=" + arr[0].split('-')[0] + "&TeamName=" + arr[1] + "&Season=" + arr[2] + "&Division=" + arr[3] + "&Category=" + arr[4];
+                });
+            });
+
+            $("#btnPlayoffs").click(function () {
+                window.location.href = "Playoffs.aspx?event=" + g_EventID[client].Playoffs;
+            });
+
+            $("#btnSchedules").click(function () {
+                window.location.href = "Schedules.aspx?event=" + g_EventID[client].Schedules;
+            });
+
+            // link to the html of Champion_Weekend schedules
+            $("#btnChampion").click(function (e) {
+                e.preventDefault(); // Prevent the default behavior of the radio button
+
+                var url = "https://www.agilex.ca/HTML/" + client + "/ChampionshipWeekend";
+                var myModal = new bootstrap.Modal($("#exampleModal"), {});
+
+                loadChampionWeenendImage(url, $("#modalBody"));
+
+                myModal.show();
+            });
+
+            $.tablesorter.addParser({
+                // set a unique id 
+                id: 'team',
+                is: function (s) {
+                    // return false so this parser is not auto detected 
+                    return false;
+                },
+                format: function (s, table, cell, cellIndex) {
+                    // get data attributes from $(cell).attr('data-something');
+                    // check specific column using cellIndex
+                    return $(cell).attr('data');
+                },
+                // set type, either numeric or text 
+                type: 'text'
+            });
+
+            $.tablesorter.addParser({
+                // set a unique id 
+                id: 'WLT',
+                is: function (s) {
+                    // return false so this parser is not auto detected 
+                    return false;
+                },
+                format: function (s, table, cell, cellIndex) {
+                    // get data attributes from $(cell).attr('data-something');
+                    // check specific column using cellIndex
+                    if (s == "") {
+                        return $.tablesorter.formatFloat(s);
+                    }
+
+                    var dataset = s.split('-');
+                    var r = "";
+                    var item = dataset[0];
+                    if (item.length == 2) {
+                        r += "0" + item;
+                    }
+                    else if (item.length == 1) {
+                        r += "00" + item;
+                    }
+                    else {
+                        r += item;
+                    }
+
+                    item = dataset[2];
+                    if (item.length == 2) {
+                        r += "0" + item;
+                    }
+                    else if (item.length == 1) {
+                        r += "00" + item;
+                    }
+                    else {
+                        r += item;
+                    }
+
+                    item = 99 - dataset[1];
+                    if (item.length == 2) {
+                        r += "0" + item;
+                    }
+                    else if (item.length == 1) {
+                        r += "00" + item;
+                    }
+                    else {
+                        r += item;
+                    }
+
+                    return $.tablesorter.formatFloat(r);
+                },
+                // set type, either numeric or text 
+                type: 'numeric'
+            });
+
+            $.tablesorter.addParser({
+                // set a unique id 
+                id: 'STREAK',
+                is: function (s) {
+                    return false;
+                },
+                format: function (s, table, cell, cellIndex) {
+                    var dataset = s.split(' ');
+                    var str = "";
+                    if (dataset.length == 2) {
+                        if ($.trim(dataset[0]).toUpperCase() == "WON") {
+                            str = dataset[1] * 10;
+                        }
+                        else if ($.trim(dataset[0]).toUpperCase() == "TIED") {
+                            str = dataset[1] * 1;
+                        }
+                        else if ($.trim(dataset[0]).toUpperCase() == "LOST") {
+                            str = dataset[1] * (-1);
+                        }
+                    }
+
+                    return str;
+                },
+                // set type, either numeric or text 
+                type: 'numeric'
+            });
+
+            if (client == "NYHL") {
+                $.tablesorter.defaults.headers = { 0: { sorter: false }, 1: { sorter: 'team' }, 3: { sorter: 'WLT' }, 11: { sorter: 'WLT' }, 12: { sorter: 'STREAK' } };
+            }
+            else {
+                $.tablesorter.defaults.headers = { 0: { sorter: false }, 1: { sorter: 'team' }, 3: { sorter: 'WLT' }, 8: { sorter: 'WLT' }, 9: { sorter: 'WLT' }, 10: { sorter: 'WLT' }, 11: { sorter: 'STREAK' } };
+            }
+
+            $(".tablesorter").each(function () {
+                $(this).tablesorter();
+            });
+        });
+    </script>
+
+    <style type="text/css">
+        .modal-dialog {
+            min-width: 650px;
+            height: auto;
+        }
+        button.btn-close {
+            width: 15px; height: 15px;
+        }
+        .modal-header {
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="modalBody"></div>
+                <div class="modal-footer border-0"></div>
+            </div>
+        </div>
+    </div>
+
+    <form method="post" action="./Standings.aspx?event=185" id="ctl01">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="7A997BE5" />
+<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+        <div class="container">
+            <div class="row mt-2">
+                <span class="col-lg-6 col-md-6 col-sm-6 text-start"><span id="lbTitle" class="page-title fw-bold">NYHL WINTER SEASON - Standings</span></span>
+                <span class="col-lg-3 col-md-6 col-sm-6 text-end"></span>
+                <span class="col-lg-3 col-md-12 col-sm-12 text-end"><a class="link-copyright" target="_blank" href="http://www.agilex.ca">Powered by AGILEX</a>&nbsp;</span>
+                <input name="lbEventID" type="hidden" id="lbEventID" value="189" />
+                <input name="lbGameType" type="hidden" id="lbGameType" value="WS" />
+                <input type="hidden" name="hfRestoredFilters" id="hfRestoredFilters" />
+                <input type="submit" name="btnRestore" value="" id="btnRestore" style="display: none;" />
+            </div>
+
+            <div class="row clearfix col-lg-12 col-md-12 col-sm-12 mt-3">
+                <div id="pnlDiv" class="col-lg-2 col-md-3 col-sm-8">
+	
+                    <label for="ddlDiv" class="control-label fw-bold"><span id="lbDivision">Division</span></label>
+                    <div class="text-start">
+                        <select name="ddlDiv" id="ddlDiv" class="form-control form-select">
+		<option value="U07">Under 7</option>
+		<option value="U08">Under 8</option>
+		<option value="U09">Under 9</option>
+		<option value="U10">Under 10</option>
+		<option value="U11">Under 11</option>
+		<option value="U12">Under 12</option>
+		<option value="U13">Under 13</option>
+		<option value="U14">Under 14</option>
+		<option selected="selected" value="U15">Under 15</option>
+		<option value="U16">Under 16</option>
+		<option value="U17">Under 17</option>
+		<option value="U18">Under 18</option>
+		<option value="U21">Under 21</option>
+		<option value="OTH">Other</option>
+
+	</select>
+                    </div>
+                
+</div>
+                <div id="pnlTier" class="col-lg-2 col-md-3 col-sm-8">
+	
+                    <label for="ddlTier" class="control-label fw-bold"><span id="lbTier">Tier</span></label>
+                    <div class="text-start">
+                        <select name="ddlTier" id="ddlTier" class="form-control form-select">
+		<option value="Tier 1">Tier 1</option>
+		<option value="Tier 2">Tier 2</option>
+		<option selected="selected" value="Tier 3">Tier 3</option>
+
+	</select>
+                    </div>
+                
+</div>
+                
+                <div id="pnlType" class="col-lg-2 col-md-3 col-sm-8">
+	
+                    <label for="ddlType" class="control-label fw-bold"><span id="lbType">Game Type</span></label>
+                    <div class="text-left">
+                        <select name="ddlType" id="ddlType" class="form-control form-select">
+		<option value="FS">Fall Season</option>
+		<option selected="selected" value="WS">Winter Season</option>
+
+	</select>
+                    </div>
+                
+</div>
+                <div id="pnlSeason" class="col-lg-2 col-md-3 col-sm-8">
+	
+                    <label for="ddlSeason" class="control-label fw-bold"><span id="lbSeason">Season</span></label>
+                    <div class="text-start">
+                        <select name="ddlSeason" id="ddlSeason" class="form-control form-select">
+		<option selected="selected" value="26-27">26-27</option>
+		<option value="25-26">25-26</option>
+		<option value="24-25">24-25</option>
+		<option value="23-24">23-24</option>
+		<option value="22-23">22-23</option>
+
+	</select>
+                    </div>
+                
+</div>
+                
+            </div>
+
+            <div class="row mt-2 switch-panel">
+                <div class="col-12 text-end">
+                    <div class="btn-group" role="group" aria-label="Basic radio toggle button group">
+                        <input type="radio" class="btn-check" name="btnradio" id="btnSchedules" autocomplete="off" />
+                        <label class="btn btn-outline-secondary" for="btnSchedules">Schedules</label>
+
+                        <input type="radio" class="btn-check" name="btnradio" id="btnStandings" autocomplete="off" checked />
+                        <label class="btn btn-outline-secondary" for="btnStandings">Standings</label>
+
+                        <input type="radio" class="btn-check" name="btnradio" id="btnPlayoffs" autocomplete="off" />
+                        <label class="btn btn-outline-secondary" for="btnPlayoffs">Brackets</label>
+
+                        
+                    </div>
+                </div>
+            </div>
+
+            
+                    <div class="clearfix mt-3">
+                        <label for="st_tblRepeater" class="control-label fw-bold"><span id="rptMain_st_lbDetail_0"></span></label>
+
+                        <div class="table-responsive">
+                            <table id="st_tblRepeater" class="tablesorter table table-striped table-standing-mobile">
+                                
+                                        <thead class="table-dark">
+                                            <tr>
+                                                <th scope="col" class="col-4 text-center" title="Name of team">Team</th>
+                                                <th scope="col" class="col-1" title="Game(s) played">GP</th>
+                                                <th scope="col" class="tdWLT col-1" title="Win-Lose-Tie">W-L-T</th>
+                                                <th scope="col" class="col-1" title="Points in the season">PTS</th>
+                                                <th scope="col" class="col-1" title="Win percentage">WIN%</th>
+                                                <th scope="col" class="tdGFA col-1" title="Goals for average">GFA</th>
+                                                <th scope="col" class="tdGAA col-1" title="Goals against average">GAA</th>
+                                                <th scope="col" class="tdGF col-1" title="Goals for">GF</th>
+                                                <th scope="col" class="tdGA col-1" title="Goals against">GA</th>
+                                                <th scope="col" class="tdGFGA col-1" title="GF/GA">GF/GA</th>
+                                                <th scope="col" class="tdHome col-1" title="W-L-T record at home">Home</th>
+                                                <th scope="col" class="tdAway col-1" title="W-L-T record while away">Away</th>
+                                                <th scope="col" class="tdP10 col-1" title="W-L-T record in the past 10 games">P10</th>
+                                                <th scope="col" class="col-1" title="Streak">Streak</th>
+                                                <th scope="col" class="tdPIM col-1" title="Penalty in minutes">PIM</th>
+                                            </tr>
+                                        </thead>
+                                    
+                                        <tr>
+                                            <td class="cell-team align-middle" data='WILLOWDALE'>
+                                                <span class="logo-span">
+                                                    <img class="logo-img mx-auto d-block" src='../Images/NYHL/Logo/WI9.png' alt='' data-alt='WI9' onerror="this.classList.add('error');" />
+                                                </span>
+                                                <div class="balloon" data-teamid='3748' data-season='26-27'>
+                                                    <a href="javascript:void(0)" class="linkButton fw-bold"  title="" data="3748|WILLOWDALE|26-27|U15|SL|WI9">
+                                                        WILLOWDALE
+                                                    </a>
+                                                </div>
+                                            </td>
+                                            <td data-label="GP" class="align-middle">0</td>
+                                            <td data-label="W-L-T" class="align-middle"></td>
+                                            <td data-label="PTS" class="align-middle"></td>
+                                            <td data-label="WIN%" class="align-middle"></td>
+                                            <td data-label="GFA" class="align-middle tdGFA"></td>
+                                            <td data-label="GAA" class="align-middle tdGAA"></td>
+                                            <td data-label="GF" class="align-middle tdGF"></td>
+                                            <td data-label="GA" class="align-middle tdGA"></td>
+                                            <td data-label="GF/GA" class="align-middle tdGFGA"></td>
+                                            <td data-label="Home" class="align-middle tdHome"></td>
+                                            <td data-label="Away" class="align-middle tdAway"></td>
+                                            <td data-label="P10" class="align-middle tdP10"></td>
+                                            <td data-label="Streak" class="align-middle"></td>
+                                            <td data-label="PIM" class="align-middle tdPIM"></td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td class="cell-team align-middle" data='WARREN PARK'>
+                                                <span class="logo-span">
+                                                    <img class="logo-img mx-auto d-block" src='../Images/NYHL/Logo/WP9.png' alt='' data-alt='WP9' onerror="this.classList.add('error');" />
+                                                </span>
+                                                <div class="balloon" data-teamid='3762' data-season='26-27'>
+                                                    <a href="javascript:void(0)" class="linkButton fw-bold"  title="" data="3762|WARREN PARK|26-27|U15|SL|WP9">
+                                                        WARREN PARK
+                                                    </a>
+                                                </div>
+                                            </td>
+                                            <td data-label="GP" class="align-middle">0</td>
+                                            <td data-label="W-L-T" class="align-middle"></td>
+                                            <td data-label="PTS" class="align-middle"></td>
+                                            <td data-label="WIN%" class="align-middle"></td>
+                                            <td data-label="GFA" class="align-middle tdGFA"></td>
+                                            <td data-label="GAA" class="align-middle tdGAA"></td>
+                                            <td data-label="GF" class="align-middle tdGF"></td>
+                                            <td data-label="GA" class="align-middle tdGA"></td>
+                                            <td data-label="GF/GA" class="align-middle tdGFGA"></td>
+                                            <td data-label="Home" class="align-middle tdHome"></td>
+                                            <td data-label="Away" class="align-middle tdAway"></td>
+                                            <td data-label="P10" class="align-middle tdP10"></td>
+                                            <td data-label="Streak" class="align-middle"></td>
+                                            <td data-label="PIM" class="align-middle tdPIM"></td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td class="cell-team align-middle" data='FAUSTINA WHITE'>
+                                                <span class="logo-span">
+                                                    <img class="logo-img mx-auto d-block" src='../Images/NYHL/Logo/FA9.png' alt='' data-alt='FA9' onerror="this.classList.add('error');" />
+                                                </span>
+                                                <div class="balloon" data-teamid='3860' data-season='26-27'>
+                                                    <a href="javascript:void(0)" class="linkButton fw-bold"  title="" data="3860|FAUSTINA WHITE|26-27|U15|SL|FA9">
+                                                        FAUSTINA WHITE
+                                                    </a>
+                                                </div>
+                                            </td>
+                                            <td data-label="GP" class="align-middle">0</td>
+                                            <td data-label="W-L-T" class="align-middle"></td>
+                                            <td data-label="PTS" class="align-middle"></td>
+                                            <td data-label="WIN%" class="align-middle"></td>
+                                            <td data-label="GFA" class="align-middle tdGFA"></td>
+                                            <td data-label="GAA" class="align-middle tdGAA"></td>
+                                            <td data-label="GF" class="align-middle tdGF"></td>
+                                            <td data-label="GA" class="align-middle tdGA"></td>
+                                            <td data-label="GF/GA" class="align-middle tdGFGA"></td>
+                                            <td data-label="Home" class="align-middle tdHome"></td>
+                                            <td data-label="Away" class="align-middle tdAway"></td>
+                                            <td data-label="P10" class="align-middle tdP10"></td>
+                                            <td data-label="Streak" class="align-middle"></td>
+                                            <td data-label="PIM" class="align-middle tdPIM"></td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td class="cell-team align-middle" data='PARKDALE'>
+                                                <span class="logo-span">
+                                                    <img class="logo-img mx-auto d-block" src='../Images/NYHL/Logo/PF9.png' alt='' data-alt='PF9' onerror="this.classList.add('error');" />
+                                                </span>
+                                                <div class="balloon" data-teamid='3900' data-season='26-27'>
+                                                    <a href="javascript:void(0)" class="linkButton fw-bold"  title="" data="3900|PARKDALE|26-27|U15|SL|PF9">
+                                                        PARKDALE
+                                                    </a>
+                                                </div>
+                                            </td>
+                                            <td data-label="GP" class="align-middle">0</td>
+                                            <td data-label="W-L-T" class="align-middle"></td>
+                                            <td data-label="PTS" class="align-middle"></td>
+                                            <td data-label="WIN%" class="align-middle"></td>
+                                            <td data-label="GFA" class="align-middle tdGFA"></td>
+                                            <td data-label="GAA" class="align-middle tdGAA"></td>
+                                            <td data-label="GF" class="align-middle tdGF"></td>
+                                            <td data-label="GA" class="align-middle tdGA"></td>
+                                            <td data-label="GF/GA" class="align-middle tdGFGA"></td>
+                                            <td data-label="Home" class="align-middle tdHome"></td>
+                                            <td data-label="Away" class="align-middle tdAway"></td>
+                                            <td data-label="P10" class="align-middle tdP10"></td>
+                                            <td data-label="Streak" class="align-middle"></td>
+                                            <td data-label="PIM" class="align-middle tdPIM"></td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td class="cell-team align-middle" data='SCARBOROUGH RED'>
+                                                <span class="logo-span">
+                                                    <img class="logo-img mx-auto d-block" src='../Images/NYHL/Logo/SAE.png' alt='' data-alt='SAE' onerror="this.classList.add('error');" />
+                                                </span>
+                                                <div class="balloon" data-teamid='3968' data-season='26-27'>
+                                                    <a href="javascript:void(0)" class="linkButton fw-bold"  title="" data="3968|SCARBOROUGH RED|26-27|U15|SL|SAE">
+                                                        SCARBOROUGH RED
+                                                    </a>
+                                                </div>
+                                            </td>
+                                            <td data-label="GP" class="align-middle">0</td>
+                                            <td data-label="W-L-T" class="align-middle"></td>
+                                            <td data-label="PTS" class="align-middle"></td>
+                                            <td data-label="WIN%" class="align-middle"></td>
+                                            <td data-label="GFA" class="align-middle tdGFA"></td>
+                                            <td data-label="GAA" class="align-middle tdGAA"></td>
+                                            <td data-label="GF" class="align-middle tdGF"></td>
+                                            <td data-label="GA" class="align-middle tdGA"></td>
+                                            <td data-label="GF/GA" class="align-middle tdGFGA"></td>
+                                            <td data-label="Home" class="align-middle tdHome"></td>
+                                            <td data-label="Away" class="align-middle tdAway"></td>
+                                            <td data-label="P10" class="align-middle tdP10"></td>
+                                            <td data-label="Streak" class="align-middle"></td>
+                                            <td data-label="PIM" class="align-middle tdPIM"></td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td class="cell-team align-middle" data='VICTORIA VILLAGE'>
+                                                <span class="logo-span">
+                                                    <img class="logo-img mx-auto d-block" src='../Images/NYHL/Logo/VV9.png' alt='' data-alt='VV9' onerror="this.classList.add('error');" />
+                                                </span>
+                                                <div class="balloon" data-teamid='4024' data-season='26-27'>
+                                                    <a href="javascript:void(0)" class="linkButton fw-bold"  title="" data="4024|VICTORIA VILLAGE|26-27|U15|SL|VV9">
+                                                        VICTORIA VILLAGE
+                                                    </a>
+                                                </div>
+                                            </td>
+                                            <td data-label="GP" class="align-middle">0</td>
+                                            <td data-label="W-L-T" class="align-middle"></td>
+                                            <td data-label="PTS" class="align-middle"></td>
+                                            <td data-label="WIN%" class="align-middle"></td>
+                                            <td data-label="GFA" class="align-middle tdGFA"></td>
+                                            <td data-label="GAA" class="align-middle tdGAA"></td>
+                                            <td data-label="GF" class="align-middle tdGF"></td>
+                                            <td data-label="GA" class="align-middle tdGA"></td>
+                                            <td data-label="GF/GA" class="align-middle tdGFGA"></td>
+                                            <td data-label="Home" class="align-middle tdHome"></td>
+                                            <td data-label="Away" class="align-middle tdAway"></td>
+                                            <td data-label="P10" class="align-middle tdP10"></td>
+                                            <td data-label="Streak" class="align-middle"></td>
+                                            <td data-label="PIM" class="align-middle tdPIM"></td>
+                                        </tr>
+                                    
+                            </table>
+                        </div>
+                        <div class="clearfix"></div>
+                    </div>
+                
+        </div>
+    </form>
+</body>
+</html>
