@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-03T01:58:02.306481Z",
+  "scrapedAt": "2026-12-03T04:51:32.718126Z",
   "gameCount": 1443,
   "games": [
     {
@@ -25563,8 +25563,11 @@
       "gameType": "FS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-02/20:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-02_21:40_Etobicoke_Avenue Road",
