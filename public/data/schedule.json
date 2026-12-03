@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-03T04:51:32.718126Z",
+  "scrapedAt": "2026-12-03T16:20:08.729824Z",
   "gameCount": 1443,
   "games": [
     {
@@ -30146,18 +30146,18 @@
       "score": null
     },
     {
-      "id": "26-27_2026-12-13_16:10_West Hill_Scarborough",
+      "id": "26-27_2026-12-13_16:10_Faustina White_West Hill",
       "date": "2026-12-13",
       "time": "16:10",
       "homeTeam": {
         "id": "",
-        "name": "Scarborough",
-        "logo": "SAE"
+        "name": "West Hill",
+        "logo": "WH1"
       },
       "awayTeam": {
         "id": "",
-        "name": "West Hill",
-        "logo": "WH1"
+        "name": "Faustina White",
+        "logo": "FA9"
       },
       "division": "U10",
       "tier": "Tier 3",
