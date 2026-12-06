@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-06T01:32:17.039292Z",
+  "scrapedAt": "2026-12-06T03:50:10.252427Z",
   "gameCount": 1484,
   "games": [
     {
@@ -26363,8 +26363,11 @@
       "gameType": "FS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-04/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-04_19:20_Ted Reeve Red_Parkdale",
@@ -26385,8 +26388,11 @@
       "gameType": "FS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-04/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-04_20:30_Duffield Black_York Mills Red",
@@ -26407,8 +26413,11 @@
       "gameType": "FS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-04/20:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-12-04_21:40_North Toronto Green_Leaside Gold",
@@ -26429,8 +26438,11 @@
       "gameType": "FS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-04/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-04_18:10_Seaside Hockey_Warren Park Red",
