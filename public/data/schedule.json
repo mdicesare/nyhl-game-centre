@@ -1,7 +1,7 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-08T14:10:38.812671Z",
-  "gameCount": 1624,
+  "scrapedAt": "2026-12-08T16:34:12.283536Z",
+  "gameCount": 1625,
   "games": [
     {
       "id": "26-27_2026-09-11_18:00_Knights_Vaughan Black",
@@ -36701,9 +36701,31 @@
       "score": null
     },
     {
-      "id": "26-27_2027-01-04_18:10_York Mills Blue_Ted Reeve",
+      "id": "26-27_2027-01-04_18:10_Duffield Red_Knights",
       "date": "2027-01-04",
       "time": "18:10",
+      "homeTeam": {
+        "id": "",
+        "name": "Knights",
+        "logo": "NK3"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Duffield Red",
+        "logo": "DF9"
+      },
+      "division": "U09",
+      "tier": "Tier E",
+      "gameType": "WS",
+      "arena": "Pleasantview",
+      "livebarn": "https://livebarn.com/en/video/4114/2027-01-04/18:10",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-04_19:20_York Mills Blue_Ted Reeve",
+      "date": "2027-01-04",
+      "time": "19:20",
       "homeTeam": {
         "id": "",
         "name": "Ted Reeve",
@@ -36716,28 +36738,6 @@
       },
       "division": "U10",
       "tier": "Tier 2",
-      "gameType": "WS",
-      "arena": "Pleasantview",
-      "livebarn": "https://livebarn.com/en/video/4114/2027-01-04/18:10",
-      "status": "scheduled",
-      "score": null
-    },
-    {
-      "id": "26-27_2027-01-04_19:20_Etobicoke_Leaside Gold",
-      "date": "2027-01-04",
-      "time": "19:20",
-      "homeTeam": {
-        "id": "",
-        "name": "Leaside Gold",
-        "logo": "LE9"
-      },
-      "awayTeam": {
-        "id": "",
-        "name": "Etobicoke",
-        "logo": "EH9"
-      },
-      "division": "U13",
-      "tier": "Tier 3",
       "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2027-01-04/19:20",
@@ -38241,94 +38241,6 @@
       "score": null
     },
     {
-      "id": "26-27_2027-01-09_14:20_Mimico_Vaughan Red",
-      "date": "2027-01-09",
-      "time": "14:20",
-      "homeTeam": {
-        "id": "",
-        "name": "Vaughan Red",
-        "logo": "VAR"
-      },
-      "awayTeam": {
-        "id": "",
-        "name": "Mimico",
-        "logo": "QC9"
-      },
-      "division": "U11",
-      "tier": "Tier 2",
-      "gameType": "WS",
-      "arena": "Al Palladini A",
-      "livebarn": "",
-      "status": "scheduled",
-      "score": null
-    },
-    {
-      "id": "26-27_2027-01-09_15:30_Knights_Vaughan Red",
-      "date": "2027-01-09",
-      "time": "15:30",
-      "homeTeam": {
-        "id": "",
-        "name": "Vaughan Red",
-        "logo": "VAR"
-      },
-      "awayTeam": {
-        "id": "",
-        "name": "Knights",
-        "logo": "NK3"
-      },
-      "division": "U12",
-      "tier": "Tier 3",
-      "gameType": "WS",
-      "arena": "Al Palladini A",
-      "livebarn": "",
-      "status": "scheduled",
-      "score": null
-    },
-    {
-      "id": "26-27_2027-01-09_16:40_Vaughan Red_Leaside Red",
-      "date": "2027-01-09",
-      "time": "16:40",
-      "homeTeam": {
-        "id": "",
-        "name": "Leaside Red",
-        "logo": "LE9"
-      },
-      "awayTeam": {
-        "id": "",
-        "name": "Vaughan Red",
-        "logo": "VAR"
-      },
-      "division": "U15",
-      "tier": "Tier 1",
-      "gameType": "WS",
-      "arena": "Al Palladini A",
-      "livebarn": "",
-      "status": "scheduled",
-      "score": null
-    },
-    {
-      "id": "26-27_2027-01-09_17:50_West Hill_Vaughan Red",
-      "date": "2027-01-09",
-      "time": "17:50",
-      "homeTeam": {
-        "id": "",
-        "name": "Vaughan Red",
-        "logo": "VAR"
-      },
-      "awayTeam": {
-        "id": "",
-        "name": "West Hill",
-        "logo": "WH1"
-      },
-      "division": "U13",
-      "tier": "Tier 1",
-      "gameType": "WS",
-      "arena": "Al Palladini A",
-      "livebarn": "",
-      "status": "scheduled",
-      "score": null
-    },
-    {
       "id": "26-27_2027-01-09_12:10_Ted Reeve Black_North Toronto Red",
       "date": "2027-01-09",
       "time": "12:10",
@@ -38373,21 +38285,21 @@
       "score": null
     },
     {
-      "id": "26-27_2027-01-09_14:10_Vaughan White_Vaughan Black",
+      "id": "26-27_2027-01-09_14:10_Etobicoke_Leaside Gold",
       "date": "2027-01-09",
       "time": "14:10",
       "homeTeam": {
         "id": "",
-        "name": "Vaughan Black",
-        "logo": "VAR"
+        "name": "Leaside Gold",
+        "logo": "LE9"
       },
       "awayTeam": {
         "id": "",
-        "name": "Vaughan White",
-        "logo": "VAR"
+        "name": "Etobicoke",
+        "logo": "EH9"
       },
-      "division": "U09",
-      "tier": "Tier E",
+      "division": "U13",
+      "tier": "Tier 3",
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2027-01-09/14:10",
@@ -38457,6 +38369,116 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2027-01-09/17:30",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-09_13:10_Vaughan White_Vaughan Black",
+      "date": "2027-01-09",
+      "time": "13:10",
+      "homeTeam": {
+        "id": "",
+        "name": "Vaughan Black",
+        "logo": "VAR"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Vaughan White",
+        "logo": "VAR"
+      },
+      "division": "U09",
+      "tier": "Tier E",
+      "gameType": "WS",
+      "arena": "Vgn Sports Village B",
+      "livebarn": "https://livebarn.com/en/video/4121/2027-01-09/13:10",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-09_14:20_Mimico_Vaughan Red",
+      "date": "2027-01-09",
+      "time": "14:20",
+      "homeTeam": {
+        "id": "",
+        "name": "Vaughan Red",
+        "logo": "VAR"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Mimico",
+        "logo": "QC9"
+      },
+      "division": "U11",
+      "tier": "Tier 2",
+      "gameType": "WS",
+      "arena": "Vgn Sports Village B",
+      "livebarn": "https://livebarn.com/en/video/4121/2027-01-09/14:20",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-09_15:30_Vaughan Red_Forest Hill Gold",
+      "date": "2027-01-09",
+      "time": "15:30",
+      "homeTeam": {
+        "id": "",
+        "name": "Forest Hill Gold",
+        "logo": "FH9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Vaughan Red",
+        "logo": "VAR"
+      },
+      "division": "U15",
+      "tier": "Tier 1",
+      "gameType": "WS",
+      "arena": "Vgn Sports Village B",
+      "livebarn": "https://livebarn.com/en/video/4121/2027-01-09/15:30",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-09_16:40_Knights_Vaughan Red",
+      "date": "2027-01-09",
+      "time": "16:40",
+      "homeTeam": {
+        "id": "",
+        "name": "Vaughan Red",
+        "logo": "VAR"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Knights",
+        "logo": "NK3"
+      },
+      "division": "U12",
+      "tier": "Tier 3",
+      "gameType": "WS",
+      "arena": "Vgn Sports Village B",
+      "livebarn": "https://livebarn.com/en/video/4121/2027-01-09/16:40",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-09_17:50_West Hill_Vaughan Red",
+      "date": "2027-01-09",
+      "time": "17:50",
+      "homeTeam": {
+        "id": "",
+        "name": "Vaughan Red",
+        "logo": "VAR"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "West Hill",
+        "logo": "WH1"
+      },
+      "division": "U13",
+      "tier": "Tier 1",
+      "gameType": "WS",
+      "arena": "Vgn Sports Village B",
+      "livebarn": "https://livebarn.com/en/video/4121/2027-01-09/17:50",
       "status": "scheduled",
       "score": null
     },
