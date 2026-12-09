@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-08T16:34:12.283536Z",
+  "scrapedAt": "2026-12-09T00:35:46.610006Z",
   "gameCount": 1625,
   "games": [
     {
@@ -28513,8 +28513,11 @@
       "gameType": "FS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 21,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-08_19:30_Vaughan White_Faustina White",
@@ -28601,8 +28604,11 @@
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-08/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 9
+      }
     },
     {
       "id": "26-27_2026-12-08_19:10_West Hill_Vaughan JCC",
@@ -28755,8 +28761,11 @@
       "gameType": "FS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-08/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-08_19:20_Faustina White_Etobicoke",
@@ -28909,8 +28918,11 @@
       "gameType": "FS",
       "arena": "Leaside B",
       "livebarn": "https://livebarn.com/en/video/3754/2026-12-08/17:55",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 8,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-08_19:00_Leaside White_Willowdale",
@@ -34493,7 +34505,7 @@
         "logo": "DF9"
       },
       "division": "U11",
-      "tier": "",
+      "tier": "Tier 3",
       "gameType": "WS",
       "arena": "John Booth",
       "livebarn": "",
@@ -35491,13 +35503,13 @@
       "score": null
     },
     {
-      "id": "26-27_2027-01-03_19:15_Warren Park Red_Parkwoods",
+      "id": "26-27_2027-01-03_19:15_Warren Park Red_Scarborough",
       "date": "2027-01-03",
       "time": "19:15",
       "homeTeam": {
         "id": "",
-        "name": "Parkwoods",
-        "logo": "PW9"
+        "name": "Scarborough",
+        "logo": "SAE"
       },
       "awayTeam": {
         "id": "",
