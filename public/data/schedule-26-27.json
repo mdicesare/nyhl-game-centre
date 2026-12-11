@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-10T20:48:25.771446Z",
+  "scrapedAt": "2026-12-11T04:30:46.073569Z",
   "gameCount": 1765,
   "games": [
     {
@@ -29113,8 +29113,11 @@
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-10/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 13,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-10_19:10_Warren Park Red_Avenue Road",
@@ -29135,8 +29138,11 @@
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-10/19:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-10_20:20_Etobicoke Blue_West Hill",
@@ -29157,8 +29163,11 @@
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-10/20:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-12-10_21:30_Vaughan Red_Forest Hill Gold",
@@ -29179,8 +29188,11 @@
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-10/21:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-10_18:10_Faustina Black_Leaside Red",
@@ -29201,8 +29213,11 @@
       "gameType": "FS",
       "arena": "Ford Performance Centre 3",
       "livebarn": "https://livebarn.com/en/video/4126/2026-12-10/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-10_19:20_Faustina Black_North Toronto",
@@ -29223,8 +29238,11 @@
       "gameType": "FS",
       "arena": "Ford Performance Centre 3",
       "livebarn": "https://livebarn.com/en/video/4126/2026-12-10/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-10_20:30_Faustina Black_Vaughan Red",
@@ -29245,8 +29263,11 @@
       "gameType": "FS",
       "arena": "Ford Performance Centre 3",
       "livebarn": "https://livebarn.com/en/video/4126/2026-12-10/20:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-10_21:40_Faustina Black_York Mills Blue",
@@ -29267,8 +29288,11 @@
       "gameType": "FS",
       "arena": "Ford Performance Centre 3",
       "livebarn": "https://livebarn.com/en/video/4126/2026-12-10/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-10_18:10_West Hill_Forest Hill",
@@ -29289,8 +29313,11 @@
       "gameType": "FS",
       "arena": "Heron Park 1",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 9,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-10_19:20_Ted Reeve_York Mills Red",
@@ -29311,8 +29338,11 @@
       "gameType": "FS",
       "arena": "Heron Park 1",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-10_20:30_York Mills_West Hill",
@@ -29333,8 +29363,11 @@
       "gameType": "FS",
       "arena": "Heron Park 1",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-10_21:40_West Hill_Avenue Road Orange",
@@ -29355,8 +29388,11 @@
       "gameType": "FS",
       "arena": "Heron Park 1",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-10_19:10_Warren Park_North Toronto",
@@ -29377,8 +29413,11 @@
       "gameType": "FS",
       "arena": "John Booth",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-10_20:20_Etobicoke White_York Mills Blue",
@@ -29399,8 +29438,11 @@
       "gameType": "FS",
       "arena": "John Booth",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-10_21:30_Duffield Black_Etobicoke",
@@ -29421,8 +29463,11 @@
       "gameType": "FS",
       "arena": "John Booth",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-10_18:40_Vaughan JCC_Knights",
@@ -29443,8 +29488,11 @@
       "gameType": "FS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-10/18:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-12-10_19:40_Vaughan Red_York Mills Blue",
@@ -29465,8 +29513,11 @@
       "gameType": "FS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-10/19:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-10_20:50_Vaughan Blue_York Mills Red",
@@ -29487,8 +29538,11 @@
       "gameType": "FS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-10/20:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-10_22:00_Ted Reeve Black_Forest Hill Gold",
@@ -29509,8 +29563,11 @@
       "gameType": "FS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-10/22:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-12-10_18:10_Knights_Etobicoke",
@@ -29531,8 +29588,11 @@
       "gameType": "FS",
       "arena": "Victoria Village",
       "livebarn": "https://livebarn.com/en/video/4426/2026-12-10/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 12,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-10_19:20_Scarborough Red_Parkdale White",
@@ -29553,8 +29613,11 @@
       "gameType": "FS",
       "arena": "Victoria Village",
       "livebarn": "https://livebarn.com/en/video/4426/2026-12-10/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-10_20:30_Knights_Seaside Hockey",
@@ -29575,8 +29638,11 @@
       "gameType": "FS",
       "arena": "Victoria Village",
       "livebarn": "https://livebarn.com/en/video/4426/2026-12-10/20:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-10_21:40_Victoria Village Orange_Forest Hill Blue",
@@ -29597,8 +29663,11 @@
       "gameType": "FS",
       "arena": "Victoria Village",
       "livebarn": "https://livebarn.com/en/video/4426/2026-12-10/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-11_18:10_North Toronto Red_George Bell",
@@ -40315,31 +40384,9 @@
       "score": null
     },
     {
-      "id": "26-27_2027-01-12_20:50_Leaside Red_Knights",
+      "id": "26-27_2027-01-12_20:50_Forest Hill Gold_Leaside Red",
       "date": "2027-01-12",
       "time": "20:50",
-      "homeTeam": {
-        "id": "",
-        "name": "Knights",
-        "logo": "NK3"
-      },
-      "awayTeam": {
-        "id": "",
-        "name": "Leaside Red",
-        "logo": "LE9"
-      },
-      "division": "U17",
-      "tier": "Tier 2",
-      "gameType": "WS",
-      "arena": "Leaside A",
-      "livebarn": "https://livebarn.com/en/video/3705/2027-01-12/20:50",
-      "status": "scheduled",
-      "score": null
-    },
-    {
-      "id": "26-27_2027-01-12_22:00_Forest Hill Gold_Leaside Red",
-      "date": "2027-01-12",
-      "time": "22:00",
       "homeTeam": {
         "id": "",
         "name": "Leaside Red",
@@ -40352,6 +40399,28 @@
       },
       "division": "U15",
       "tier": "Tier 1",
+      "gameType": "WS",
+      "arena": "Leaside A",
+      "livebarn": "https://livebarn.com/en/video/3705/2027-01-12/20:50",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-12_22:00_Leaside Red_Knights",
+      "date": "2027-01-12",
+      "time": "22:00",
+      "homeTeam": {
+        "id": "",
+        "name": "Knights",
+        "logo": "NK3"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Leaside Red",
+        "logo": "LE9"
+      },
+      "division": "U17",
+      "tier": "Tier 2",
       "gameType": "WS",
       "arena": "Leaside A",
       "livebarn": "https://livebarn.com/en/video/3705/2027-01-12/22:00",
