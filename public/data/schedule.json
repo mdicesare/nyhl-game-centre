@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-13T17:19:40.686954Z",
+  "scrapedAt": "2026-12-13T19:54:03.600595Z",
   "gameCount": 1765,
   "games": [
     {
@@ -30894,8 +30894,11 @@
       "gameType": "FS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-13/13:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-13_14:50_Duffield Red_Faustina Black",
