@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-13T19:54:03.600595Z",
+  "scrapedAt": "2026-12-14T04:52:15.766925Z",
   "gameCount": 1765,
   "games": [
     {
@@ -30388,8 +30388,11 @@
       "gameType": "FS",
       "arena": "Al Palladini B",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 8,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-13_17:45_York Mills_Vaughan JCC",
@@ -30410,8 +30413,11 @@
       "gameType": "WS",
       "arena": "Al Palladini B",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-13_18:55_Scarborough_Vaughan Red",
@@ -30432,8 +30438,11 @@
       "gameType": "FS",
       "arena": "Al Palladini B",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-13_20:05_Willowdale_Vaughan Black",
@@ -30454,8 +30463,11 @@
       "gameType": "FS",
       "arena": "Al Palladini B",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-13_18:05_Avenue Road Black_East York",
@@ -30476,8 +30488,11 @@
       "gameType": "FS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-13/18:05",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-13_19:15_Avenue Road_Willowdale",
@@ -30498,8 +30513,11 @@
       "gameType": "FS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-13/19:15",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 9
+      }
     },
     {
       "id": "26-27_2026-12-13_20:25_Avenue Road Black_Ted Reeve",
@@ -30520,8 +30538,11 @@
       "gameType": "WS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-13/20:25",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-13_21:35_Faustina Black_Avenue Road",
@@ -30542,8 +30563,11 @@
       "gameType": "WS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-13/21:35",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-13_17:50_Victoria Village_Duffield White",
@@ -30564,8 +30588,11 @@
       "gameType": "FS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-13/17:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 9,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-13_19:00_Avenue Road_Seaside Hockey",
@@ -30586,8 +30613,11 @@
       "gameType": "WS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-13/19:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-13_20:10_Avenue Road_Vaughan JCC Blue",
@@ -30608,8 +30638,11 @@
       "gameType": "WS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-13/20:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 8
+      }
     },
     {
       "id": "26-27_2026-12-13_21:20_North Toronto_Faustina Black",
@@ -30630,8 +30663,11 @@
       "gameType": "WS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-13/21:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 12,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-13_17:10_Faustina Black_Vaughan Black",
@@ -30652,8 +30688,11 @@
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-13/17:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-13_18:20_Warren Park Red_Willowdale",
@@ -30674,8 +30713,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-13/18:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-13_19:30_Faustina Black_Ted Reeve",
@@ -30696,8 +30738,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-13/19:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-13_20:40_Victoria Village_Warren Park",
@@ -30718,8 +30763,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-13/20:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-13_16:10_Faustina White_West Hill",
@@ -30740,8 +30788,11 @@
       "gameType": "WS",
       "arena": "Heron Park 1",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-13_17:20_Scarborough Red_Willowdale",
@@ -30762,8 +30813,11 @@
       "gameType": "WS",
       "arena": "Heron Park 1",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-13_18:30_North Toronto_Willowdale",
@@ -30784,8 +30838,11 @@
       "gameType": "WS",
       "arena": "Heron Park 1",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-13_17:10_Ted Reeve Black_York Mills Blue",
@@ -30806,8 +30863,11 @@
       "gameType": "FS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-12-13/17:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 11,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-13_18:20_Forest Hill_Ted Reeve Red",
@@ -30828,8 +30888,11 @@
       "gameType": "WS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-12-13/18:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-13_19:30_Parkwoods_York Mills Red",
@@ -30850,8 +30913,11 @@
       "gameType": "WS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-12-13/19:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-13_20:40_Goulding Park_East York",
@@ -30872,8 +30938,11 @@
       "gameType": "WS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-12-13/20:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-13_13:50_Vaughan White_Etobicoke",
@@ -30919,8 +30988,11 @@
       "gameType": "FS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-13/14:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 11
+      }
     },
     {
       "id": "26-27_2026-12-13_16:00_Vaughan JCC_Warren Park Red",
@@ -30941,8 +31013,11 @@
       "gameType": "FS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-13/16:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-13_17:00_Duffield Black_Humber Valley",
@@ -30963,8 +31038,11 @@
       "gameType": "FS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-13/17:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-13_14:40_Duffield Red_Vaughan Red",
@@ -30985,8 +31063,11 @@
       "gameType": "FS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-12-13/14:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 12,
+        "home": 16
+      }
     },
     {
       "id": "26-27_2026-12-13_15:50_Duffield White_West Hill",
@@ -31007,8 +31088,11 @@
       "gameType": "WS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-12-13/15:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 9,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-12-13_17:00_Warren Park_York Mills Red",
@@ -31029,8 +31113,11 @@
       "gameType": "WS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-12-13/17:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-13_18:00_York Mills_Avenue Road",
@@ -31051,8 +31138,11 @@
       "gameType": "WS",
       "arena": "Westwood 4",
       "livebarn": "https://livebarn.com/en/video/3732/2026-12-13/18:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-14_18:10_Seaside Hockey_West Hill Black",
