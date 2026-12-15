@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-15T20:06:56.832136Z",
+  "scrapedAt": "2026-12-15T20:33:40.688835Z",
   "gameCount": 1765,
   "games": [
     {
@@ -34558,7 +34558,7 @@
         "logo": "QC9"
       },
       "division": "U14",
-      "tier": "",
+      "tier": "Tier 3",
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-21/20:30",
