@@ -199,6 +199,13 @@ jobs:
 
   tests:
     name: Tests
+    # Waiting on scrape is what makes the ref below resolve to the fresh
+    # snapshot: without it this job ran in parallel, judged the *previous*
+    # run's data while build shipped the new one — in December 2026 the
+    # site served FS tables under the WS game type for four days, a bad
+    # snapshot passed the gate on old data and reached Pages, and the
+    # healed snapshot sat blocked behind the stale verdict.
+    needs: [scrape]
     runs-on: ubuntu-latest
     # Data commits are [skip ci], so push CI never sees them: gate this
     # deploy on the suites reading the snapshot the scrape just made —
