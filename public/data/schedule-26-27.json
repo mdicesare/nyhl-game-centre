@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-15T14:57:19.228560Z",
+  "scrapedAt": "2026-12-15T16:40:46.604454Z",
   "gameCount": 1765,
   "games": [
     {
@@ -9584,7 +9584,7 @@
         "logo": "FA9"
       },
       "division": "U15",
-      "tier": "Tier 3",
+      "tier": "",
       "gameType": "FS",
       "arena": "Ford Performance Centre 3",
       "livebarn": "https://livebarn.com/en/video/4126/2026-10-29/20:30",
@@ -11734,7 +11734,7 @@
         "logo": "SAE"
       },
       "division": "U15",
-      "tier": "Tier 3",
+      "tier": "",
       "gameType": "FS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-11-02/20:30",
@@ -24459,7 +24459,7 @@
         "logo": "WP9"
       },
       "division": "U15",
-      "tier": "Tier 3",
+      "tier": "",
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-11-30/21:30",
@@ -31409,7 +31409,7 @@
         "logo": "PF9"
       },
       "division": "U15",
-      "tier": "Tier 3",
+      "tier": "",
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-14/20:20",
