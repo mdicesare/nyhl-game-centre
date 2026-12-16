@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-16T01:04:13.977676Z",
+  "scrapedAt": "2026-12-16T06:57:53.636775Z",
   "gameCount": 1916,
   "games": [
     {
@@ -32015,7 +32015,7 @@
       "livebarn": "",
       "status": "final",
       "score": {
-        "away": 2,
+        "away": 4,
         "home": 1
       }
     },
@@ -32038,8 +32038,11 @@
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-15_21:50_Vaughan White_Vaughan Black",
@@ -32060,8 +32063,11 @@
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-15_18:10_Ted Reeve Red_Duffield Black",
@@ -32107,8 +32113,11 @@
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-15/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-15_20:20_Vaughan JCC White_Ted Reeve Black",
@@ -32129,8 +32138,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-15/20:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-15_21:30_West Hill_Leaside Red",
@@ -32151,8 +32163,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-15/21:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-15_19:10_Vaughan JCC_East York",
@@ -32173,8 +32188,11 @@
       "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-15/19:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-15_20:20_Victoria Village Orange_Seaside Hockey",
@@ -32195,8 +32213,11 @@
       "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-15/20:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-15_21:30_East York_Duffield Black",
@@ -32217,8 +32238,11 @@
       "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-15/21:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-15_18:10_Parkwoods_Forest Hill",
@@ -32264,8 +32288,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-15/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-15_20:30_York Mills Red_Vaughan Red",
@@ -32286,8 +32313,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-15/20:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-15_21:40_Vaughan Blue_Forest Hill Blue",
@@ -32308,8 +32338,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-15/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-15_19:40_York Mills Blue_Leaside Red",
@@ -32330,8 +32363,11 @@
       "gameType": "WS",
       "arena": "Leaside A",
       "livebarn": "https://livebarn.com/en/video/3705/2026-12-15/19:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-15_20:50_Vaughan Red_Leaside White",
@@ -32352,8 +32388,11 @@
       "gameType": "WS",
       "arena": "Leaside A",
       "livebarn": "https://livebarn.com/en/video/3705/2026-12-15/20:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-15_22:00_Ted Reeve Black_Leaside Gold",
@@ -32374,8 +32413,11 @@
       "gameType": "WS",
       "arena": "Leaside A",
       "livebarn": "https://livebarn.com/en/video/3705/2026-12-15/22:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-15_17:55_North Toronto_Leaside Red",
