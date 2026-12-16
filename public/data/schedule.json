@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-16T22:06:13.849248Z",
+  "scrapedAt": "2026-12-16T23:20:29.395545Z",
   "gameCount": 1916,
   "games": [
     {
@@ -1576,7 +1576,7 @@
       "homeTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "awayTeam": {
         "id": "",
@@ -3601,7 +3601,7 @@
       "homeTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "awayTeam": {
         "id": "",
@@ -7181,7 +7181,7 @@
       "awayTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "division": "U08",
       "tier": "Tier E",
@@ -10481,7 +10481,7 @@
       "awayTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "division": "U08",
       "tier": "Tier E",
@@ -14126,7 +14126,7 @@
       "homeTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "awayTeam": {
         "id": "",
@@ -17331,7 +17331,7 @@
       "awayTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "division": "U08",
       "tier": "Tier E",
@@ -19926,7 +19926,7 @@
       "homeTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "awayTeam": {
         "id": "",
@@ -21706,7 +21706,7 @@
       "awayTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "division": "U08",
       "tier": "Tier E",
@@ -26781,7 +26781,7 @@
       "awayTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "division": "U08",
       "tier": "Tier E",
@@ -31026,7 +31026,7 @@
       "homeTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "awayTeam": {
         "id": "",
@@ -33598,7 +33598,7 @@
       "homeTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "awayTeam": {
         "id": "",
@@ -36370,7 +36370,7 @@
       "homeTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "awayTeam": {
         "id": "",
@@ -39516,7 +39516,7 @@
       "homeTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "awayTeam": {
         "id": "",
@@ -42931,7 +42931,7 @@
       "awayTeam": {
         "id": "",
         "name": "Humber Valley",
-        "logo": "HB9"
+        "logo": "HV9"
       },
       "division": "U08",
       "tier": "Tier E",
@@ -46169,8 +46169,7 @@
       "WS"
     ],
     "seasons": [
-      "26-27",
-      "25-26"
+      "26-27"
     ],
     "logos": {
       "AV9": "AV9.png",
@@ -46181,7 +46180,7 @@
       "FH9": "FH9.png",
       "GB9": "GB9.png",
       "GP9": "GP9.png",
-      "HB9": "HB9.png",
+      "HV9": "HV9.png",
       "LE9": "LE9.png",
       "NK3": "NK3.png",
       "NT9": "NT9.png",
