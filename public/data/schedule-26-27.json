@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-15T22:55:33.526077Z",
+  "scrapedAt": "2026-12-16T01:04:13.977676Z",
   "gameCount": 1916,
   "games": [
     {
@@ -31988,8 +31988,11 @@
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 9,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-12-15_19:30_Vaughan White_Faustina White",
@@ -32010,8 +32013,11 @@
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-15_20:40_Leaside Red_Vaughan Blue",
@@ -32076,8 +32082,11 @@
       "gameType": "FS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-15/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-15_19:20_Faustina Black_Duffield Red",
@@ -32230,8 +32239,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-15/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-15_19:20_Etobicoke_Warren Park",
@@ -32384,8 +32396,11 @@
       "gameType": "WS",
       "arena": "Leaside B",
       "livebarn": "https://livebarn.com/en/video/3754/2026-12-15/17:55",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 9
+      }
     },
     {
       "id": "26-27_2026-12-15_19:00_Scarborough Red_Leaside White",
@@ -32406,8 +32421,11 @@
       "gameType": "WS",
       "arena": "Leaside B",
       "livebarn": "https://livebarn.com/en/video/3754/2026-12-15/19:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-16_18:10_Willowdale_Etobicoke",
