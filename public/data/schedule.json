@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-17T18:53:38.510353Z",
+  "scrapedAt": "2026-12-17T20:54:54.298547Z",
   "gameCount": 1916,
   "games": [
     {
@@ -36368,7 +36368,7 @@
         "logo": "SAE"
       },
       "division": "U15",
-      "tier": "",
+      "tier": "Tier 3",
       "gameType": "WS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2027-01-03/20:40",
@@ -42462,7 +42462,7 @@
         "logo": "WI9"
       },
       "division": "U15",
-      "tier": "",
+      "tier": "Tier 3",
       "gameType": "WS",
       "arena": "Heron Park 1",
       "livebarn": "",
@@ -46181,8 +46181,7 @@
       "WS"
     ],
     "seasons": [
-      "26-27",
-      "25-26"
+      "26-27"
     ],
     "logos": {
       "AV9": "AV9.png",
