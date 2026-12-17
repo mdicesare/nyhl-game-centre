@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-17T03:11:17.468287Z",
+  "scrapedAt": "2026-12-17T06:59:43.925911Z",
   "gameCount": 1916,
   "games": [
     {
@@ -32563,8 +32563,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-16/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-17_18:10_West Hill_Vaughan Black",
@@ -46178,7 +46181,8 @@
       "WS"
     ],
     "seasons": [
-      "26-27"
+      "26-27",
+      "25-26"
     ],
     "logos": {
       "AV9": "AV9.png",
