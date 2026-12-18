@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-18T11:09:34.962107Z",
+  "scrapedAt": "2026-12-18T18:41:43.033179Z",
   "gameCount": 1916,
   "games": [
     {
@@ -32937,7 +32937,7 @@
       "livebarn": "",
       "status": "final",
       "score": {
-        "away": 6,
+        "away": 7,
         "home": 0
       }
     },
