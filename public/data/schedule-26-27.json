@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-19T02:00:33.495371Z",
+  "scrapedAt": "2026-12-19T06:02:08.585038Z",
   "gameCount": 2054,
   "games": [
     {
@@ -33210,8 +33210,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-18/20:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-18_21:30_North Toronto Green_Ted Reeve Black",
@@ -33232,8 +33235,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-18/21:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-18_19:10_Leaside Red_Parkwoods",
@@ -33279,8 +33285,11 @@
       "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-18/20:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-12-18_21:30_Willowdale_Scarborough",
@@ -33301,8 +33310,11 @@
       "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-18/21:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-18_18:10_Willowdale_Etobicoke",
@@ -33373,8 +33385,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-18/20:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-18_21:40_Duffield Black_East York",
@@ -33395,8 +33410,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-18/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-18_18:10_Warren Park_North Toronto",
@@ -33467,8 +33485,11 @@
       "gameType": "WS",
       "arena": "Lambton",
       "livebarn": "https://livebarn.com/en/video/4198/2026-12-18/20:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-18_21:40_Duffield White_Warren Park",
@@ -33489,8 +33510,11 @@
       "gameType": "WS",
       "arena": "Lambton",
       "livebarn": "https://livebarn.com/en/video/4198/2026-12-18/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-18_18:40_Ted Reeve Black_York Mills Blue",
@@ -33561,8 +33585,11 @@
       "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-18/21:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-18_22:05_Vaughan Red_Ted Reeve Red",
@@ -33583,8 +33610,11 @@
       "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-18/22:05",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-19_15:25_Vaughan Red_Warren Park White",
@@ -49310,7 +49340,8 @@
       "WS"
     ],
     "seasons": [
-      "26-27"
+      "26-27",
+      "25-26"
     ],
     "logos": {
       "AV9": "AV9.png",
