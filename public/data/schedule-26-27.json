@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-19T10:40:02.220505Z",
+  "scrapedAt": "2026-12-19T18:08:05.693285Z",
   "gameCount": 2054,
   "games": [
     {
@@ -32763,8 +32763,11 @@
       "gameType": "WS",
       "arena": "Ford Performance Centre 3",
       "livebarn": "https://livebarn.com/en/video/4126/2026-12-17/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-17_18:10_Leaside Gold_Knights",
@@ -33723,8 +33726,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-19/12:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-19_13:10_Port Credit_Humber Valley",
