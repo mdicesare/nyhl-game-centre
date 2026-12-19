@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-19T18:08:05.693285Z",
+  "scrapedAt": "2026-12-19T20:01:44.717999Z",
   "gameCount": 2054,
   "games": [
     {
@@ -33751,8 +33751,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-19/13:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-19_14:20_Vaughan Black_Duffield Black",
@@ -49346,8 +49349,7 @@
       "WS"
     ],
     "seasons": [
-      "26-27",
-      "25-26"
+      "26-27"
     ],
     "logos": {
       "AV9": "AV9.png",
