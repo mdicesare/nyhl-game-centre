@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-18T23:25:36.784406Z",
+  "scrapedAt": "2026-12-19T02:00:33.495371Z",
   "gameCount": 2054,
   "games": [
     {
@@ -33160,8 +33160,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-18/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 9
+      }
     },
     {
       "id": "26-27_2026-12-18_19:10_Parkdale_Ted Reeve Black",
@@ -33182,8 +33185,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-18/19:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-18_20:20_Mimico_West Hill",
@@ -33248,8 +33254,11 @@
       "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-18/19:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 9,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-18_20:20_West Hill_Parkwoods",
@@ -33314,8 +33323,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-18/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-18_19:20_Parkdale_Leaside Red",
@@ -33336,8 +33348,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-18/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-18_20:30_York Mills Blue_Parkdale",
@@ -33402,8 +33417,11 @@
       "gameType": "WS",
       "arena": "Lambton",
       "livebarn": "https://livebarn.com/en/video/4198/2026-12-18/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-18_19:20_Warren Park_Parkdale White",
@@ -33424,8 +33442,11 @@
       "gameType": "WS",
       "arena": "Lambton",
       "livebarn": "https://livebarn.com/en/video/4198/2026-12-18/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 8,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-18_20:30_Knights_Warren Park",
@@ -33490,8 +33511,11 @@
       "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-18/18:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-18_19:50_Victoria Village_Knights",
@@ -33512,8 +33536,11 @@
       "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-18/19:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-18_21:00_Vaughan Blue_Ted Reeve Red",
