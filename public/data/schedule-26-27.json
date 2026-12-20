@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-19T22:50:39.414968Z",
+  "scrapedAt": "2026-12-20T01:49:08.719260Z",
   "gameCount": 2054,
   "games": [
     {
@@ -33688,8 +33688,11 @@
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-19_19:00_Leaside Red_Vaughan Red",
@@ -33710,8 +33713,11 @@
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-19_12:10_Ted Reeve Red_George Bell",
@@ -33857,8 +33863,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-19/17:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-20_16:35_Vaughan Blue_Vaughan White",
