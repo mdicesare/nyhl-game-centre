@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-20T18:12:26.021617Z",
+  "scrapedAt": "2026-12-20T20:25:37.471747Z",
   "gameCount": 2054,
   "games": [
     {
@@ -34394,8 +34394,11 @@
       "gameType": "WS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-20/13:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 8,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-20_14:50_Avenue Road_Forest Hill Gold",
@@ -34416,8 +34419,11 @@
       "gameType": "WS",
       "arena": "Westwood 3",
       "livebarn": "https://livebarn.com/en/video/3731/2026-12-20/14:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-20_16:00_Vaughan JCC_Etobicoke",
@@ -49373,8 +49379,7 @@
       "WS"
     ],
     "seasons": [
-      "26-27",
-      "25-26"
+      "26-27"
     ],
     "logos": {
       "AV9": "AV9.png",
