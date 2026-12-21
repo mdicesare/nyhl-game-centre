@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-21T12:54:09.675833Z",
+  "scrapedAt": "2026-12-21T22:01:00.628053Z",
   "gameCount": 2054,
   "games": [
     {
@@ -32065,7 +32065,7 @@
       "livebarn": "",
       "status": "final",
       "score": {
-        "away": 3,
+        "away": 8,
         "home": 1
       }
     },
@@ -47028,21 +47028,21 @@
       "score": null
     },
     {
-      "id": "26-27_2027-01-26_18:20_Vaughan Red_West Hill Black",
+      "id": "26-27_2027-01-26_18:20_York Mills_Vaughan Red",
       "date": "2027-01-26",
       "time": "18:20",
       "homeTeam": {
         "id": "",
-        "name": "West Hill Black",
-        "logo": "WH1"
-      },
-      "awayTeam": {
-        "id": "",
         "name": "Vaughan Red",
         "logo": "VAR"
       },
-      "division": "U09",
-      "tier": "Tier 1",
+      "awayTeam": {
+        "id": "",
+        "name": "York Mills",
+        "logo": "YM9"
+      },
+      "division": "U11",
+      "tier": "Tier 2",
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
@@ -47468,21 +47468,21 @@
       "score": null
     },
     {
-      "id": "26-27_2027-01-27_18:10_York Mills_Vaughan Red",
+      "id": "26-27_2027-01-27_18:10_Vaughan Red_Forest Hill",
       "date": "2027-01-27",
       "time": "18:10",
       "homeTeam": {
         "id": "",
-        "name": "Vaughan Red",
-        "logo": "VAR"
+        "name": "Forest Hill",
+        "logo": "FH9"
       },
       "awayTeam": {
         "id": "",
-        "name": "York Mills",
-        "logo": "YM9"
+        "name": "Vaughan Red",
+        "logo": "VAR"
       },
-      "division": "U11",
-      "tier": "Tier 2",
+      "division": "U10",
+      "tier": "Tier 1",
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2027-01-27/18:10",
@@ -48744,20 +48744,20 @@
       "score": null
     },
     {
-      "id": "26-27_2027-01-31_18:45_Vaughan Red_Forest Hill",
+      "id": "26-27_2027-01-31_18:45_Vaughan Red_West Hill Black",
       "date": "2027-01-31",
       "time": "18:45",
       "homeTeam": {
         "id": "",
-        "name": "Forest Hill",
-        "logo": "FH9"
+        "name": "West Hill Black",
+        "logo": "WH1"
       },
       "awayTeam": {
         "id": "",
         "name": "Vaughan Red",
         "logo": "VAR"
       },
-      "division": "U10",
+      "division": "U09",
       "tier": "Tier 1",
       "gameType": "WS",
       "arena": "Al Palladini B",
