@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-21T01:59:48.012635Z",
+  "scrapedAt": "2026-12-21T07:03:14.451221Z",
   "gameCount": 2054,
   "games": [
     {
@@ -34038,8 +34038,11 @@
       "gameType": "WS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-20/20:25",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 8,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-20_21:35_East York_Etobicoke",
@@ -34060,8 +34063,11 @@
       "gameType": "WS",
       "arena": "Chesswood 1",
       "livebarn": "https://livebarn.com/en/video/3734/2026-12-20/21:35",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-20_17:50_Avenue Road_Willowdale",
@@ -34132,8 +34138,11 @@
       "gameType": "WS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-20/20:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 7
+      }
     },
     {
       "id": "26-27_2026-12-20_21:20_Parkdale_Warren Park",
@@ -34154,8 +34163,11 @@
       "gameType": "WS",
       "arena": "Chesswood 2",
       "livebarn": "https://livebarn.com/en/video/3735/2026-12-20/21:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-20_17:10_Duffield White_York Mills",
@@ -34251,8 +34263,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-20/20:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-20_16:10_Victoria Village_East York",
@@ -34275,8 +34290,8 @@
       "livebarn": "",
       "status": "final",
       "score": {
-        "away": 1,
-        "home": 4
+        "away": 2,
+        "home": 5
       }
     },
     {
@@ -34423,8 +34438,11 @@
       "gameType": "WS",
       "arena": "Scarborough Centennial",
       "livebarn": "https://livebarn.com/en/video/4197/2026-12-20/20:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-20_13:50_Duffield Red_Avenue Road",
@@ -49445,7 +49463,8 @@
       "WS"
     ],
     "seasons": [
-      "26-27"
+      "26-27",
+      "25-26"
     ],
     "logos": {
       "AV9": "AV9.png",
