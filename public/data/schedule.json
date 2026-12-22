@@ -1,7 +1,7 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-22T12:36:28.904857Z",
-  "gameCount": 2054,
+  "scrapedAt": "2026-12-22T20:15:23.118364Z",
+  "gameCount": 2058,
   "games": [
     {
       "id": "26-27_2026-09-11_18:00_Knights_Vaughan Black",
@@ -45473,6 +45473,94 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2027-01-23/16:40",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-23_14:50_LPC Wild_Faustina Black",
+      "date": "2027-01-23",
+      "time": "14:50",
+      "homeTeam": {
+        "id": "",
+        "name": "Faustina Black",
+        "logo": "FA9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "LPC Wild",
+        "logo": ""
+      },
+      "division": "U11",
+      "tier": "",
+      "gameType": "",
+      "arena": "Scotiabank Pond 3",
+      "livebarn": "https://livebarn.com/en/video/4089/2027-01-23/14:50",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-23_16:00_Erindale_Leaside Red",
+      "date": "2027-01-23",
+      "time": "16:00",
+      "homeTeam": {
+        "id": "",
+        "name": "Leaside Red",
+        "logo": "LE9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Erindale",
+        "logo": ""
+      },
+      "division": "U10",
+      "tier": "",
+      "gameType": "",
+      "arena": "Scotiabank Pond 3",
+      "livebarn": "https://livebarn.com/en/video/4089/2027-01-23/16:00",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-23_17:10_Applewood_North Toronto",
+      "date": "2027-01-23",
+      "time": "17:10",
+      "homeTeam": {
+        "id": "",
+        "name": "North Toronto",
+        "logo": "NT9"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Applewood",
+        "logo": ""
+      },
+      "division": "U13",
+      "tier": "",
+      "gameType": "",
+      "arena": "Scotiabank Pond 3",
+      "livebarn": "https://livebarn.com/en/video/4089/2027-01-23/17:10",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "id": "26-27_2027-01-23_18:20_Port Credit_Vaughan Blue",
+      "date": "2027-01-23",
+      "time": "18:20",
+      "homeTeam": {
+        "id": "",
+        "name": "Vaughan Blue",
+        "logo": "VAR"
+      },
+      "awayTeam": {
+        "id": "",
+        "name": "Port Credit",
+        "logo": "PCS"
+      },
+      "division": "U14",
+      "tier": "",
+      "gameType": "",
+      "arena": "Scotiabank Pond 3",
+      "livebarn": "https://livebarn.com/en/video/4089/2027-01-23/18:20",
       "status": "scheduled",
       "score": null
     },
