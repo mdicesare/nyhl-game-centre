@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-21T23:25:34.185558Z",
+  "scrapedAt": "2026-12-22T02:00:51.231342Z",
   "gameCount": 2054,
   "games": [
     {
@@ -34836,8 +34836,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-21/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-21_19:20_Faustina White_Etobicoke",
@@ -34858,8 +34861,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-21/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-21_20:30_Mimico_Etobicoke White",
@@ -34924,8 +34930,11 @@
       "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-21/19:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-21_20:20_York Mills Red_East York",
@@ -34990,8 +34999,11 @@
       "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-21/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-21_19:20_Knights_Avenue Road Orange",
@@ -35012,8 +35024,11 @@
       "gameType": "WS",
       "arena": "Fenside",
       "livebarn": "https://livebarn.com/en/video/4142/2026-12-21/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-21_20:30_Leaside Red_Parkwoods",
@@ -35078,8 +35093,11 @@
       "gameType": "WS",
       "arena": "Forest Hill",
       "livebarn": "https://livebarn.com/en/video/4437/2026-12-21/19:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-21_20:20_Forest Hill Blue_Ted Reeve Black",
@@ -35144,8 +35162,11 @@
       "gameType": "WS",
       "arena": "Honey and Barry North",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 8,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-21_19:15_Duffield_Vaughan JCC White",
@@ -35166,8 +35187,11 @@
       "gameType": "WS",
       "arena": "Honey and Barry North",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 7
+      }
     },
     {
       "id": "26-27_2026-12-21_20:25_Leaside Gold_Vaughan JCC Blue",
@@ -35210,8 +35234,11 @@
       "gameType": "WS",
       "arena": "John Booth",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-21_19:20_Duffield_Parkdale",
@@ -35232,8 +35259,11 @@
       "gameType": "WS",
       "arena": "John Booth",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-21_20:30_Warren Park_Knights",
@@ -35298,8 +35328,11 @@
       "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-21/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 0,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-12-21_19:20_Avenue Road_Knights",
@@ -35320,8 +35353,11 @@
       "gameType": "WS",
       "arena": "Pleasantview",
       "livebarn": "https://livebarn.com/en/video/4114/2026-12-21/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 9,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-21_20:30_Victoria Village Orange_Duffield White",
