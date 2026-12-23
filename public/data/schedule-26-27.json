@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-23T03:17:16.396667Z",
+  "scrapedAt": "2026-12-23T07:00:05.412142Z",
   "gameCount": 2058,
   "games": [
     {
@@ -35560,8 +35560,11 @@
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-22_18:10_Knights_Etobicoke",
@@ -35657,8 +35660,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-22/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-22_19:10_East York_Vaughan Red",
@@ -35729,8 +35735,11 @@
       "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-22/21:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-22_18:10_Etobicoke_Duffield White",
@@ -35826,8 +35835,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-22/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 4,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-22_19:40_York Mills Red_Leaside Gold",
@@ -35898,8 +35910,11 @@
       "gameType": "WS",
       "arena": "Leaside A",
       "livebarn": "https://livebarn.com/en/video/3705/2026-12-22/22:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 0
+      }
     },
     {
       "id": "26-27_2026-12-22_17:55_Leaside Gold_Scarborough Black",
@@ -49695,7 +49710,8 @@
       "WS"
     ],
     "seasons": [
-      "26-27"
+      "26-27",
+      "25-26"
     ],
     "logos": {
       "AV9": "AV9.png",
