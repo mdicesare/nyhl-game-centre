@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-23T00:14:00.329285Z",
+  "scrapedAt": "2026-12-23T03:17:16.396667Z",
   "gameCount": 2058,
   "games": [
     {
@@ -35510,8 +35510,11 @@
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-22_20:40_Etobicoke White_Vaughan Red",
@@ -35532,8 +35535,11 @@
       "gameType": "WS",
       "arena": "Al Palladini A",
       "livebarn": "",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 3,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-22_21:50_Forest Hill Gold_Vaughan Red",
@@ -35601,8 +35607,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-22/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 7,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-22_20:30_Parkdale_Seaside Hockey",
@@ -35623,8 +35632,11 @@
       "gameType": "WS",
       "arena": "Downsview",
       "livebarn": "https://livebarn.com/en/video/4195/2026-12-22/20:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-22_21:40_West Hill_Duffield Black",
@@ -35667,8 +35679,11 @@
       "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-22/19:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 6
+      }
     },
     {
       "id": "26-27_2026-12-22_20:20_Leaside White_Scarborough",
@@ -35689,8 +35704,11 @@
       "gameType": "WS",
       "arena": "East York",
       "livebarn": "https://livebarn.com/en/video/3877/2026-12-22/20:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 4
+      }
     },
     {
       "id": "26-27_2026-12-22_21:30_West Hill_Scarborough Black",
@@ -35733,8 +35751,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-22/18:10",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-22_19:20_Faustina Black_Ted Reeve Red",
@@ -35755,8 +35776,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-22/19:20",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 6,
+        "home": 2
+      }
     },
     {
       "id": "26-27_2026-12-22_20:30_Forest Hill Gold_York Mills Red",
@@ -35777,8 +35801,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-22/20:30",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 1,
+        "home": 5
+      }
     },
     {
       "id": "26-27_2026-12-22_21:40_Etobicoke_Faustina Black",
@@ -35821,8 +35848,11 @@
       "gameType": "WS",
       "arena": "Leaside A",
       "livebarn": "https://livebarn.com/en/video/3705/2026-12-22/19:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 8,
+        "home": 1
+      }
     },
     {
       "id": "26-27_2026-12-22_20:50_Leaside Red_Faustina Black",
@@ -35843,8 +35873,11 @@
       "gameType": "WS",
       "arena": "Leaside A",
       "livebarn": "https://livebarn.com/en/video/3705/2026-12-22/20:50",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-22_22:00_North Toronto Red_Leaside Red",
@@ -35912,8 +35945,11 @@
       "gameType": "WS",
       "arena": "Leaside B",
       "livebarn": "https://livebarn.com/en/video/3754/2026-12-22/19:00",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 5,
+        "home": 3
+      }
     },
     {
       "id": "26-27_2026-12-23_18:10_Warren Park_Parkdale",
