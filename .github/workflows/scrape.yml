@@ -75,6 +75,7 @@ jobs:
     # deploying the *previous* run's data.
     outputs:
       sha: ${{ steps.commit.outputs.sha }}
+      scrape_outcome: ${{ steps.run-scraper.outcome }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -90,6 +91,7 @@ jobs:
         run: pip install -r scraper/requirements.txt
 
       - name: Run scraper
+        id: run-scraper
         run: |
           season="$IN_SEASON"
           division="$IN_DIVISION"
@@ -281,3 +283,14 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  notify-on-scrape-failure:
+    name: Flag scrape failure
+    needs: [scrape]
+    if: ${{ !cancelled() && needs.scrape.outputs.scrape_outcome == 'failure' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail workflow to send notification email
+        run: |
+          echo "::error::The NYHL scraper step failed. Existing snapshot data stayed live; check the scrape job logs for details."
+          exit 1
