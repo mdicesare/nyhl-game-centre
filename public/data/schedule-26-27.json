@@ -1,6 +1,6 @@
 {
   "season": "26-27",
-  "scrapedAt": "2026-12-24T03:09:19.982698Z",
+  "scrapedAt": "2026-12-24T07:11:25.021753Z",
   "gameCount": 2058,
   "games": [
     {
@@ -36060,8 +36060,11 @@
       "gameType": "WS",
       "arena": "Habitant",
       "livebarn": "https://livebarn.com/en/video/3857/2026-12-23/21:40",
-      "status": "scheduled",
-      "score": null
+      "status": "final",
+      "score": {
+        "away": 2,
+        "home": 8
+      }
     },
     {
       "id": "26-27_2027-01-02_15:25_Vaughan Red_Leaside Gold",
@@ -49719,7 +49722,8 @@
       "WS"
     ],
     "seasons": [
-      "26-27"
+      "26-27",
+      "25-26"
     ],
     "logos": {
       "AV9": "AV9.png",
