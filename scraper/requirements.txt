@@ -17,6 +17,6 @@ lxml==6.2.1
 certifi==2026.11.20
 charset-normalizer==3.5.2
 idna==3.21
-soupsieve==2.10
+soupsieve==4.1.6
 typing_extensions==4.16.0
 urllib3==2.8.0
