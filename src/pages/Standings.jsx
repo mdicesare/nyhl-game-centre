@@ -367,8 +367,8 @@ function StandingsTable({ standings, isActive, started }) {
         </thead>
         <tbody>
           {standings.map((team, i) => {
-            const gf = (team.gfAvg * team.gp).toFixed(0)
-            const ga = (team.gaAvg * team.gp).toFixed(0)
+            const gf = team.gf ?? Math.round(team.gfAvg * team.gp)
+            const ga = team.ga ?? Math.round(team.gaAvg * team.gp)
             const diff = gf - ga
             const isUserTeam = isActive(team)
 
@@ -443,8 +443,8 @@ function StandingsTable({ standings, isActive, started }) {
 // ---- Mobile Team Row ----
 
 function TeamRow({ team, rank, isActive, isExpanded, onToggle }) {
-  const gf = (team.gfAvg * team.gp).toFixed(0)
-  const ga = (team.gaAvg * team.gp).toFixed(0)
+  const gf = team.gf ?? Math.round(team.gfAvg * team.gp)
+  const ga = team.ga ?? Math.round(team.gaAvg * team.gp)
   const diff = gf - ga
   const link = teamScheduleLink(team)
 

@@ -160,8 +160,8 @@ export default function Settings() {
         <div className="bg-white dark:bg-slate-800 rounded-xl border border-gray-200 dark:border-slate-700 p-4">
           <div className="flex items-center justify-between">
             <div>
-              <p className="font-medium dark:text-slate-200">Light Mode</p>
-              <p className="text-sm text-gray-500 dark:text-slate-400">Switch to lighter theme</p>
+              <p className="font-medium dark:text-slate-200">Dark Mode</p>
+              <p className="text-sm text-gray-500 dark:text-slate-400">Use dark theme</p>
             </div>
             <button
               onClick={toggleDark}
@@ -229,7 +229,7 @@ function ClearDataButton() {
     const keys = Object.keys(localStorage).filter((k) => k.startsWith('nyhl-'))
     keys.forEach((k) => localStorage.removeItem(k))
     // Reload to reset all state
-    window.location.href = '/nyhl-game-centre/'
+    window.location.href = import.meta.env.BASE_URL
   }
 
   return (

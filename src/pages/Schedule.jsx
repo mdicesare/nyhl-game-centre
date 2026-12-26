@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect, useCallback } from 'react'
+import { useState, useMemo, useEffect, useCallback, useRef } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { usePreferences } from '../hooks/usePreferences.jsx'
 import { useData } from '../hooks/useData.jsx'
@@ -166,6 +166,31 @@ export default function Schedule() {
     }
     return groups
   }, [filteredGames])
+
+  // Latest completed game in the current list, for auto-scroll on the All tab.
+  // Oldest-first puts it last among completed games; newest-first puts it first.
+  const latestResultId = useMemo(() => {
+    if (scheduleFilter !== 'all' || awaitingFilters) return null
+    const completed = filteredGames.filter((g) => g.status === 'final' || g.score != null)
+    if (completed.length === 0) return null
+    const target = scheduleSort === 'desc' ? completed[0] : completed[completed.length - 1]
+    return target.id
+  }, [filteredGames, scheduleFilter, scheduleSort, awaitingFilters])
+
+  const latestRef = useRef(null)
+  const lastScrolledKey = useRef(null)
+  const scrollKey = `${season}|${filters.division}|${filters.tier}|${gameTypeFilter}|${focusTeam || ''}|${scheduleSort}|${scheduleFilter}`
+
+  useEffect(() => {
+    if (!latestResultId || !latestRef.current) return
+    if (lastScrolledKey.current === scrollKey) return
+    lastScrolledKey.current = scrollKey
+    latestRef.current.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  }, [latestResultId, scrollKey])
+
+  const jumpToLatest = () => {
+    latestRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  }
 
   // Schedule applies division/tier plus the game type, so all three count
   // as active; club still shares the filter object without being read here
@@ -387,7 +412,7 @@ export default function Schedule() {
           the choice persists like the filters. Hidden when there is no
           list to order. */}
       {filteredGames.length > 0 && (
-        <div className="mb-2">
+        <div className="mb-2 flex items-center gap-4">
           <button
             onClick={() => setScheduleSort(scheduleSort === 'desc' ? 'asc' : 'desc')}
             aria-label={`Sort order: ${scheduleSort === 'desc' ? 'newest first' : 'oldest first'}. Activate to reverse.`}
@@ -396,6 +421,15 @@ export default function Schedule() {
             <span aria-hidden="true">{scheduleSort === 'desc' ? '↓' : '↑'}</span>
             {scheduleSort === 'desc' ? 'Newest first' : 'Oldest first'}
           </button>
+          {latestResultId && (
+            <button
+              type="button"
+              onClick={jumpToLatest}
+              className="text-sm text-nyhl-blue dark:text-blue-400 hover:underline"
+            >
+              Jump to latest
+            </button>
+          )}
         </div>
       )}
 
@@ -461,14 +495,23 @@ export default function Schedule() {
               {month}
             </h2>
             <div className="space-y-2">
-              {monthGames.map((game) => (
-                <GameCard
-                  key={game.id}
-                  game={game}
-                  activeTeam={displayTeam}
-                  onClick={() => setSelectedGame(game)}
-                />
-              ))}
+              {monthGames.map((game) => {
+                const isLatest = game.id === latestResultId
+                const card = (
+                  <GameCard
+                    game={game}
+                    activeTeam={displayTeam}
+                    onClick={() => setSelectedGame(game)}
+                  />
+                )
+                return isLatest ? (
+                  <div key={game.id} ref={latestRef} className="scroll-mt-20">
+                    {card}
+                  </div>
+                ) : (
+                  <div key={game.id}>{card}</div>
+                )
+              })}
             </div>
           </div>
         ))

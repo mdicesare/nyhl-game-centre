@@ -9,7 +9,7 @@ const STORAGE_KEY = 'nyhl-preferences'
 const DEFAULT_PREFS = {
   savedTeams: [],       // [{ name, division, tier, season, label? }]
   activeTeam: null,     // id (see teamId) of the active saved team
-  season: '26-27',
+  season: CURRENT_SEASON,
   // Shared filter context (persists across Schedule ↔ Standings)
   filters: {
     division: 'ALL',

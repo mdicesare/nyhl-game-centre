@@ -207,7 +207,7 @@ export default function GameDetail({ game, onClose }) {
 
         <button
           onClick={onClose}
-          className="w-full mt-6 bg-gray-100 dark:bg-slate-700 text-gray-700 dark:text-slate-200 py-3 rounded-xl font-medium hover:bg-200 dark:hover:bg-slate-600 transition-colors"
+          className="w-full mt-6 bg-gray-100 dark:bg-slate-700 text-gray-700 dark:text-slate-200 py-3 rounded-xl font-medium hover:bg-gray-200 dark:hover:bg-slate-600 transition-colors"
         >
           Close
         </button>

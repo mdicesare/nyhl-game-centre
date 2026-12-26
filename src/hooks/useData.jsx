@@ -1,5 +1,6 @@
 import { createContext, useContext, useState, useEffect, useCallback, useRef } from 'react'
 import { usePreferences } from './usePreferences.jsx'
+import { CURRENT_SEASON } from '../lib/seasons.js'
 
 const DataContext = createContext(null)
 
@@ -120,7 +121,7 @@ export function DataProvider({ children }) {
   const games = schedule?.games || []
   const standingsList = standings?.standings || []
   const metadata = schedule?.metadata || {}
-  const season = schedule?.season || standings?.season || '26-27'
+  const season = schedule?.season || standings?.season || CURRENT_SEASON
 
   // Unique values for filters. Derived from both sources: a scrape can land
   // standings without a schedule (and vice versa), and the standings-only
