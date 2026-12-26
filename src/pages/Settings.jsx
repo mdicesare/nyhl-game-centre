@@ -187,7 +187,7 @@ export default function Settings() {
         </h2>
         <div className="bg-white dark:bg-slate-800 rounded-xl border border-gray-200 dark:border-slate-700 p-4 text-sm text-gray-500 dark:text-slate-400 space-y-2">
           <p>
-            North York Hockey League Game Center — Schedules, standings, and results for your NYHL teams.
+            NYHL Fan Site — An unofficial companion for following North York Hockey League schedules, standings, and results.
           </p>
           <p>
             Data sourced from the NYHL/Agilex Game Centre. Schedules
