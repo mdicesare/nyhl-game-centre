@@ -18,7 +18,7 @@ export default function Layout() {
       <header className="gradient-navy text-white px-4 py-3 flex items-center justify-between sticky top-0 z-30 shadow-lg">
         <a href="https://nyhl.on.ca/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 shrink-0">
           <img src={`${import.meta.env.BASE_URL}images/nyhl-companion-logo.svg`} alt="NYHL" className="h-8 w-8 rounded-lg" />
-          <span className="font-bold tracking-wide text-white text-base">NYHL</span>
+          <span className="font-bold tracking-wide text-white text-base whitespace-nowrap">NYHL Fan Site</span>
         </a>
         {/* Shown on phones too — between pages this is the only place the
             followed team stays visible. */}
