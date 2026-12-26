@@ -29,7 +29,7 @@ export default function Landing() {
       <div className="max-w-lg mx-auto px-4 py-12 flex flex-col items-center text-center flex-1 w-full">
         {/* Header */}
         <div className="flex items-center gap-3 mb-4">
-          <img src={`${import.meta.env.BASE_URL}images/NYHLLogo-h150.png`} alt="NYHL" className="h-14 w-auto" />
+          <img src={`${import.meta.env.BASE_URL}images/nyhl-companion-logo.svg`} alt="NYHL" className="h-14 w-14 rounded-xl" />
           <span className="text-5xl">🏒</span>
         </div>
         <h1 className="text-3xl font-bold mb-1 dark:text-white text-gray-900">North York Hockey League</h1>
