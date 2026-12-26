@@ -16,7 +16,7 @@ lxml==6.2.1
 # Transitives, as resolved from the above (pip --dry-run --report, 2026-10-03).
 certifi==2026.11.20
 charset-normalizer==3.5.3
-idna==3.21
+idna==3.22
 soupsieve==4.1.6
 typing_extensions==4.16.0
 urllib3==2.8.0
