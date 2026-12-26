@@ -19,4 +19,4 @@ charset-normalizer==3.5.3
 idna==3.21
 soupsieve==4.1.6
 typing_extensions==4.16.0
-urllib3==2.8.0
+urllib3==2.8.1
